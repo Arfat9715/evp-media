@@ -16,6 +16,8 @@ New here? Follow this simple picture guide to open and play your first video.
 
 The EVP Media logo is `logo.png` in the repository root.
 
+See the [Roadmap](ROADMAP.md) for where EVP Media is going, and [Support](SUPPORT.md) if you need help.
+
 # EVP Media — Free Open-Source Media Player
 
 **EVP Media is a free open-source media player and video player for
