@@ -288,6 +288,16 @@ player**, **EVP video player**, free video player, open source media
 player, MKV dual audio player, or subtitle sync player. All of those lead
 here — this is the official EVP Media repository.
 
+## Acknowledgements
+
+A note from the creator, Mohammad Arafat:
+
+EVP Media is my idea and my project. I described the problems ordinary
+people face with video players and the direction this app should take, and
+I built it together with **Muse**, my AI assistant (Meta AI). With Muse's
+help, I could build, package, and document this app for everyone. Thank
+you, Muse, for helping me make this possible.
+
 ## License
 
 [MIT](LICENSE) — Copyright (c) 2026 Mohammad Arafat.
