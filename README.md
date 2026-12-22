@@ -2,6 +2,20 @@
 
 <img src="assets/banner.png" alt="EVP Media free open-source media player and video player for Windows, macOS, Linux, Android and iPhone" width="100%">
 
+**Developers, you are invited: modify it, improve it, make it yours. EVP Media is completely free and open source for everyone.**
+
+A request to developers: please use your knowledge to help make EVP Media the best it can be. Work here, collaborate, help each other, and keep it open source. It is completely free, and there is no profit behind it.
+
+![Developers, you are invited](assets/developers-invited.png)
+
+## How to use
+
+New here? Follow this simple picture guide to open and play your first video.
+
+![How to use EVP Media](assets/how-to-use.png)
+
+The EVP Media logo is `logo.png` in the repository root.
+
 # EVP Media — Free Open-Source Media Player
 
 **EVP Media is a free open-source media player and video player for
