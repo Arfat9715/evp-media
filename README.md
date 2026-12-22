@@ -269,9 +269,11 @@ embeds the same file, so features stay identical everywhere.
 - Read the [User Guide](docs/USER_GUIDE.md) first — most questions are
   answered there.
 - Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
-- **Can you test EVP Media on your device?** The owner has no Mac or Linux
-  computer, so volunteer testers are warmly invited — see
-  [TESTING.md](TESTING.md). A few minutes of your time helps everyone.
+- **Can you test EVP Media on your device?** Mohammad Arafat only has a
+  Windows computer — no Mac, Linux, iPhone, or Huawei device — and earns
+  nothing from this free app, so he cannot pay testers. If you have one of
+  those devices, please try it and tell him honestly if it works; see
+  [TESTING.md](TESTING.md). Your few minutes help people like him.
 - Found a security problem? See [SECURITY.md](SECURITY.md).
 - Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 - Changes are listed in [CHANGELOG.md](CHANGELOG.md).

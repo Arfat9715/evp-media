@@ -7,9 +7,18 @@ play their videos without trouble. There are no ads, no tracking, and no
 profit behind it. It is made for everyone, and it will stay free for
 everyone.
 
-The person who started this project does not own a Mac or a Linux computer,
-and he earns no money from this app. So he cannot test EVP Media on every
-kind of device by himself. That is where you can help.
+> **A personal note from Mohammad Arafat**
+>
+> I am Mohammad Arafat, the person who started EVP Media. I only have a
+> Windows computer. I do not have a Mac, a Linux computer, an iPhone, or a
+> Huawei phone, so I cannot test this app on those devices myself.
+>
+> I earn nothing from EVP Media. It is completely free and open source, made
+> only to help people, so I cannot pay anyone to test it. I am asking for
+> your help from the heart: if you have one of those devices, please try
+> EVP Media and tell me honestly if it works or not. Your few minutes will
+> help people like me, who just want to watch their videos without trouble.
+> Thank you.
 
 **If you have a few minutes, please try EVP Media on your device and tell
 us how it went.** You do not need to be a developer. If you can download a
