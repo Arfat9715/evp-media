@@ -1,0 +1,84 @@
+{
+  "name": "evp-media",
+  "version": "1.0.0",
+  "description": "EVP Media - free open-source video and audio player",
+  "main": "main.js",
+  "author": "Mohammad Arafat",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win",
+    "dist:linux": "electron-builder --linux",
+    "dist:mac": "electron-builder --mac"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.arafatquest.evpmedia",
+    "productName": "EVP Media",
+    "files": [
+      "main.js",
+      "index.html",
+      "icon.png",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "EVP Media",
+      "artifactName": "EVP-Media-Setup.${ext}",
+      "installerIcon": "icon.ico",
+      "uninstallerIcon": "icon.ico",
+      "installerHeaderIcon": "icon.ico",
+      "deleteAppDataOnUninstall": false,
+      "runAfterFinish": true
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "AudioVideo",
+      "icon": "icon.png",
+      "artifactName": "EVP-Media.${ext}",
+      "maintainer": "Mohammad Arafat"
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "icon": "icon.icns",
+      "category": "public.app-category.entertainment"
+    },
+    "dmg": {
+      "title": "EVP Media",
+      "artifactName": "EVP-Media-macOS.${ext}"
+    }
+  }
+}
