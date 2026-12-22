@@ -1,0 +1,55 @@
+name: Bug report
+description: Report a problem with EVP Media
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please do **not** upload private videos.
+        A description of the file type is enough.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what actually happened?
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Android
+        - iPhone / iPad
+        - Web browser
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: EVP Media version
+      placeholder: "e.g. 1.0.0"
+  - type: input
+    id: file-type
+    attributes:
+      label: File type (if relevant)
+      description: Container and codecs if you know them.
+      placeholder: "e.g. MKV, H.264 video, Hindi AAC + English AC3 audio, SRT subtitles"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open EVP Media
+        2. Add the file
+        3. Tap Audio and choose English
+        4. ...
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots of the app (not private video content) can help.
