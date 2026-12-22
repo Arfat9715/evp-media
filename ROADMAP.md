@@ -13,6 +13,7 @@ EVP Media is completely free and open source. There is no profit behind it. This
 - **Android:** sign the app with a proper release key, so installing it feels safer and updates work smoothly.
 - **macOS:** provide a proper `.dmg` installer file.
 - **iPhone:** build a native iOS app that can ask for photo-library permission, so all videos on the phone can show inside the app, like video editing apps do.
+- **HarmonyOS (Huawei):** older HarmonyOS phones can run the Android APK — this needs testing by Huawei users. HarmonyOS NEXT does not run Android apps, so a native HarmonyOS version is planned; see the [harmonyos folder](harmonyos/README.md).
 - **Codecs:** improve support for more video and sound types, so fewer files fail to play.
 - **Translations:** add more languages and improve the ones already included, with help from native speakers.
 

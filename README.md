@@ -2,22 +2,6 @@
 
 <img src="assets/banner.png" alt="EVP Media free open-source media player and video player for Windows, macOS, Linux, Android and iPhone" width="100%">
 
-**Developers, you are invited: modify it, improve it, make it yours. EVP Media is completely free and open source for everyone.**
-
-A request to developers: please use your knowledge to help make EVP Media the best it can be. Work here, collaborate, help each other, and keep it open source. It is completely free, and there is no profit behind it.
-
-![Developers, you are invited](assets/developers-invited.png)
-
-## How to use
-
-New here? Follow this simple picture guide to open and play your first video.
-
-![How to use EVP Media](assets/how-to-use.png)
-
-The EVP Media logo is `logo.png` in the repository root.
-
-See the [Roadmap](ROADMAP.md) for where EVP Media is going, and [Support](SUPPORT.md) if you need help.
-
 # EVP Media — Free Open-Source Media Player
 
 **EVP Media is a free open-source media player and video player for
@@ -269,6 +253,7 @@ web/       single-file web version (the whole player UI)
 desktop/   Electron shell + electron-builder config
 android/   minimal Kotlin WebView app embedding the web player
 ios/       minimal SwiftUI WKWebView app embedding the web player
+harmonyos/ planned native HarmonyOS (Huawei) version — see its README
 docs/      user guide and documentation
 assets/    logo banner and social preview image
 ```
@@ -284,6 +269,9 @@ embeds the same file, so features stay identical everywhere.
 - Read the [User Guide](docs/USER_GUIDE.md) first — most questions are
   answered there.
 - Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Can you test EVP Media on your device?** The owner has no Mac or Linux
+  computer, so volunteer testers are warmly invited — see
+  [TESTING.md](TESTING.md). A few minutes of your time helps everyone.
 - Found a security problem? See [SECURITY.md](SECURITY.md).
 - Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 - Changes are listed in [CHANGELOG.md](CHANGELOG.md).

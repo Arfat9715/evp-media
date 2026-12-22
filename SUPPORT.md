@@ -30,6 +30,13 @@ Only download EVP Media from this repository, so you know the file is the real o
 - There are no ads and no tracking.
 - The full source code is open, so anyone can check how the app works.
 
+## Help us test
+
+The owner does not own a Mac or a Linux computer, and this app earns no
+money, so volunteer testers make a real difference. If you can try EVP
+Media on Windows, macOS, Linux, Android, iPhone, or Huawei HarmonyOS and
+report what happened, please see [TESTING.md](TESTING.md). Thank you!
+
 ## For developers
 
 Developers are invited to fix problems, add features, and improve translations. Please collaborate, help each other, and keep EVP Media open source and free for everyone.
