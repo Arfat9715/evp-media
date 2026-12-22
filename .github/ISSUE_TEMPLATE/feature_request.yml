@@ -1,0 +1,40 @@
+name: Feature request
+description: Suggest an idea that solves a real problem
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        EVP Media is built by solving real problems. Tell us the problem
+        first — that helps us build the right thing.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem do you have?
+      description: When does this happen, and why is it frustrating?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would you like EVP Media to do?
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where do you need this most?
+      options:
+        - Everywhere
+        - Windows
+        - macOS
+        - Linux
+        - Android
+        - iPhone / iPad
+        - Web browser
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: How do you handle this today?
+      description: Another app, a workaround, or nothing yet?
