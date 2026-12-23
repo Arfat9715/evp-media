@@ -1,0 +1,15 @@
+PackageIdentifier: ArafatQuest.EVPMedia
+PackageVersion: 0.02
+InstallerType: nullsoft
+Scope: user
+InstallModes: [interactive, silent]
+SilentInstallBehavior: install
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/Arfat9715/evp-media/releases/download/v0.02/EVP-Media-Setup.exe
+    InstallerSha256: EC52A7F427AFB646F8F0802203233BC0B8F27A97875F8E8F7E6CF375A0A8DC38
+  - Architecture: arm64
+    InstallerUrl: https://github.com/Arfat9715/evp-media/releases/download/v0.02/EVP-Media-Setup-ARM64.exe
+    InstallerSha256: FCC74865883B6921198AD53CD01F5F66156BCB3BC4F18F7D8C417BEBA958E592
+ManifestType: installer
+ManifestVersion: 1.6.0

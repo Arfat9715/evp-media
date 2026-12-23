@@ -1,0 +1,10 @@
+PackageIdentifier: ArafatQuest.EVPMedia
+PackageVersion: 0.02
+PackageLocale: en-US
+Publisher: Mohammad Arafat
+PackageName: EVP Media
+PackageUrl: https://evp-media.pages.dev/
+License: MIT
+ShortDescription: Every Video Player Media - free open-source media player, dual-audio MKV, subtitle sync, 200% volume booster. No ads, no tracking.
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0

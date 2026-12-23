@@ -11,7 +11,24 @@ and this project uses [Semantic Versioning](https://semver.org/).
 - Real app screenshots in the README after user testing.
 - GitHub social preview image upload (`assets/social-preview.png`).
 
-## [1.0.0] — Draft (not yet published)
+## [0.02] — 2026-12-23
+
+### Added
+- Android: real libmpv + FFmpeg codec engine (51 MB universal APK) —
+  MKV, MOV, AVI, WMV, FLV, TS/M2TS, RM/RMVB, VOB, MXF and more play
+  natively, with dual-audio and subtitle track switching, speed and
+  200% volume booster in a clean glass player.
+- Mobile Style 1 design (Android + iPhone/web): frosted-glass capsule
+  controls, folder gallery, first-run welcome guide that asks video
+  permission once — no popups after that, no audio-track popup at
+  video start.
+- Volume booster fixed to a real 200% on every platform.
+- Official website: https://evp-media.pages.dev/
+
+### Licence
+- Android binary is GPL-3.0-or-later (libmpv/FFmpeg); other builds MIT.
+
+## [0.01]
 
 > This version is prepared but **not yet published**. It will be released
 > only after the maintainer's validation.

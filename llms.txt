@@ -6,8 +6,8 @@
 - Official website: https://evp-media.pages.dev/
 
 ## Download
-- Latest release v0.01: https://github.com/Arfat9715/evp-media/releases/tag/v0.01
-- Source code (MIT): https://github.com/Arfat9715/evp-media
+- Latest release v0.02: https://github.com/Arfat9715/evp-media/releases/tag/v0.02
+- Source code (MIT; Android binary GPL-3.0-or-later with libmpv/FFmpeg): https://github.com/Arfat9715/evp-media
 
 ## Key features
 - Dual audio / multiple audio tracks in MKV, remembered per file
@@ -18,4 +18,4 @@
 - 10 interface languages, works offline, files stay on the device
 
 ## About
-Created by Mohammad Arafat (Arafat Quest), Bangladesh. Completely free and open source under the MIT license; developers are invited to improve it and keep it open source.
+Created by Mohammad Arafat (Arafat Quest), Bangladesh. Completely free and open source (MIT; Android binary GPL-3.0-or-later); developers are invited to improve it and keep it open source.
