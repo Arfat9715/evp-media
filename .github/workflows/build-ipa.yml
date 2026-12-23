@@ -1,0 +1,55 @@
+name: Build unsigned iPhone IPA
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-ipa:
+    runs-on: macos-latest
+    steps:
+      - name: Download iPhone source from v0.02 release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release download v0.02 --repo "${{ github.repository }}" --pattern "EVP-Media-iPhone-Source-v0.02.zip" --dir .
+          mkdir -p src
+          ditto -x -k EVP-Media-iPhone-Source-v0.02.zip src
+          find src -maxdepth 4 -print | head -200
+
+      - name: Build unsigned IPA
+        run: |
+          set -euo pipefail
+          WORKSPACE=$(find src -name '*.xcworkspace' -not -path '*Pods*' | head -1 || true)
+          PROJECT=$(find src -name '*.xcodeproj' | head -1 || true)
+          echo "Workspace: $WORKSPACE"
+          echo "Project: $PROJECT"
+          if [ -n "$WORKSPACE" ]; then
+            TARGET_ARG="-workspace $WORKSPACE"
+            LIST_JSON=$(xcodebuild -list -json -workspace "$WORKSPACE")
+          elif [ -n "$PROJECT" ]; then
+            TARGET_ARG="-project $PROJECT"
+            LIST_JSON=$(xcodebuild -list -json -project "$PROJECT")
+          else
+            echo "No Xcode workspace/project found in source zip"; exit 1
+          fi
+          echo "$LIST_JSON"
+          SCHEME=$(echo "$LIST_JSON" | python3 -c "import sys,json; d=json.load(sys.stdin); v=list(d.values())[0]; print(v['schemes'][0])")
+          echo "Scheme: $SCHEME"
+          xcodebuild $TARGET_ARG -scheme "$SCHEME" -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+          APP=$(find build/Build/Products -name '*.app' -maxdepth 3 | head -1)
+          echo "App: $APP"
+          test -n "$APP"
+          rm -rf Payload EVP-Media-iPhone.ipa
+          mkdir Payload
+          cp -R "$APP" Payload/
+          zip -r EVP-Media-iPhone.ipa Payload
+          ls -lh EVP-Media-iPhone.ipa
+
+      - name: Upload IPA to v0.02 release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release upload v0.02 EVP-Media-iPhone.ipa --repo "${{ github.repository }}" --clobber
