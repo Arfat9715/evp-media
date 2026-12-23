@@ -14,10 +14,14 @@ iPhone, and the web.
 
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android%20%7C%20iOS%20%7C%20Web-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
-![Version](https://img.shields.io/badge/version-1.0.0%20(draft)-orange)
+![Version](https://img.shields.io/badge/version-0.01%20(draft)-orange)
 ![Price](https://img.shields.io/badge/price-free-brightgreen)
 
 **No ads. No tracking. No account. Your files never leave your device.**
+
+### 🌐 Official website: [evp-media.pages.dev](https://evp-media.pages.dev/)
+
+Visit **[https://evp-media.pages.dev/](https://evp-media.pages.dev/)** to see EVP Media, try the real player in your browser, and download it for your device.
 
 [Download](#download) · [How it works](#how-it-works) · [User guide](docs/USER_GUIDE.md) · [Features](#features) · [Privacy](#privacy) · [Build from source](#build-from-source)
 
@@ -57,7 +61,7 @@ from source (see [Build from source](#build-from-source)).
 | **macOS** (Apple Silicon) | `EVP-Media-macOS.zip` | Unzip it, then drag **EVP Media.app** into Applications. This is a zip of the app, not a `.dmg`. |
 | **Linux** (any distro) | `EVP-Media-Linux.AppImage` | Make it executable (`chmod +x EVP-Media-Linux.AppImage`), then double-click / run it. No installation needed. |
 | **Linux** (Ubuntu/Debian) | `EVP-Media-Linux.deb` | Run `sudo apt install ./EVP-Media-Linux.deb`. |
-| **Android** | `EVP-Media-Android.apk` | Open the file on your phone and allow installs from your browser/file manager when Android asks. |
+| **Android** | `EVP-Media-Android.apk` | Open the file on your phone, allow installs from your browser/file manager once, then allow video permission on first open — your gallery loads automatically by folder. |
 | **iPhone / iPad** | `EVP-Media-Web.html` | Open it in Safari, tap **Share → Add to Home Screen**. It then opens like an app. There is no App Store version (see [Honest limits](#honest-limits)). |
 | **Any device (web)** | `EVP-Media-Web.html` | Open it in any modern browser. One single file, no server, no installation. |
 
@@ -200,7 +204,7 @@ EVP Media is honest about what a free player can and cannot do:
   cannot be decoded by iOS Safari/WKWebView at all.
 - **Unsigned builds:** Windows, macOS, and Android release files are not
   signed with paid certificates, hence the first-open warnings above. The
-  Android APK is debug-signed, which is fine for direct install but not for
+  Android APK is signed with the project release key for direct install; store distribution still needs
   the Play Store.
 - **macOS file:** the current macOS download is a zip of `EVP Media.app`
   for Apple Silicon, not a `.dmg`.
@@ -241,7 +245,7 @@ Details in [`ios/README.md`](ios/README.md).
 
 ### Automatic builds
 
-Pushing a version tag (for example `v1.0.0`) runs
+Pushing a version tag (for example `v0.01`) runs
 [`.github/workflows/build.yml`](.github/workflows/build.yml), which builds
 the Windows installer, Linux AppImage/deb, macOS app, and Android APK on
 GitHub runners and attaches them to a GitHub Release.
@@ -251,7 +255,7 @@ GitHub runners and attaches them to a GitHub Release.
 ```text
 web/       single-file web version (the whole player UI)
 desktop/   Electron shell + electron-builder config
-android/   minimal Kotlin WebView app embedding the web player
+android/   Java WebView app with native video gallery, embedding the web player
 ios/       minimal SwiftUI WKWebView app embedding the web player
 harmonyos/ planned native HarmonyOS (Huawei) version — see its README
 docs/      user guide and documentation
