@@ -1,0 +1,21 @@
+# EVP Media — Every Video Player Media
+
+> EVP Media is a free, open-source media player and video player for Windows, macOS, Linux, Android and iPhone/web. No ads, no tracking, no account. It solves everyday video-player problems: MKV dual-audio track switching (Hindi/English dubs in one file), subtitle sync, resume position, dialogue boost, and a clean mobile gallery.
+
+## Website
+- Official website: https://evp-media.pages.dev/
+
+## Download
+- Latest release v0.01: https://github.com/Arfat9715/evp-media/releases/tag/v0.01
+- Source code (MIT): https://github.com/Arfat9715/evp-media
+
+## Key features
+- Dual audio / multiple audio tracks in MKV, remembered per file
+- Subtitle timing, size, colour, tap-to-sync, dual subtitles
+- Resume where you left off, A-B repeat, bookmarks, sleep timer
+- Equalizer, dialogue boost / night mode, volume boost
+- Mobile gallery: first open asks video permission once, then all phone videos show folder-wise
+- 10 interface languages, works offline, files stay on the device
+
+## About
+Created by Mohammad Arafat (Arafat Quest), Bangladesh. Completely free and open source under the MIT license; developers are invited to improve it and keep it open source.
