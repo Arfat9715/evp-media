@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   build-ipa:
-    runs-on: macos-latest
+    runs-on: macos-14
     steps:
       - name: Download iPhone source from v0.02 release
         env:
