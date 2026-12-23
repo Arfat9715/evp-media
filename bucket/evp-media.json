@@ -1,0 +1,22 @@
+{
+  "version": "0.02",
+  "description": "EVP Media - Every Video Player Media, free open-source media player",
+  "homepage": "https://evp-media.pages.dev/",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Arfat9715/evp-media/releases/download/v0.02/EVP-Media-Setup.exe",
+      "hash": "ec52a7f427afb646f8f0802203233bc0b8f27a97875f8e8f7e6cf375a0a8dc38"
+    },
+    "arm64": {
+      "url": "https://github.com/Arfat9715/evp-media/releases/download/v0.02/EVP-Media-Setup-ARM64.exe",
+      "hash": "fcc74865883b6921198ad53cd01f5f66156bcb3bc4f18f7d8c417beba958e592"
+    }
+  },
+  "installer": {
+    "script": "Start-Process \"$dir\\\\EVP-Media-Setup.exe\" -ArgumentList '/S' -Wait"
+  },
+  "checkver": {
+    "github": "https://github.com/Arfat9715/evp-media"
+  }
+}
