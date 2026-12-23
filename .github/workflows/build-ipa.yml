@@ -38,7 +38,7 @@ jobs:
           echo "$LIST_JSON"
           SCHEME=$(echo "$LIST_JSON" | python3 -c "import sys,json; d=json.load(sys.stdin); v=list(d.values())[0]; print(v['schemes'][0])")
           echo "Scheme: $SCHEME"
-          xcodebuild $TARGET_ARG -scheme "$SCHEME" -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+          xcodebuild $TARGET_ARG -scheme "$SCHEME" -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build IPHONEOS_DEPLOYMENT_TARGET=18.4
           APP=$(find build/Build/Products -name '*.app' -maxdepth 3 | head -1)
           echo "App: $APP"
           test -n "$APP"
