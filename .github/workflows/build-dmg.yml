@@ -1,0 +1,32 @@
+name: Build macOS DMG
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-dmg:
+    runs-on: macos-latest
+    steps:
+      - name: Download macOS zip from v0.02 release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release download v0.02 --repo "${{ github.repository }}" --pattern "EVP-Media-macOS.zip" --dir .
+          ls -lh EVP-Media-macOS.zip
+
+      - name: Create DMG
+        run: |
+          mkdir -p dmg-root
+          ditto -x -k EVP-Media-macOS.zip dmg-root
+          ls -la dmg-root
+          hdiutil create -volname "EVP Media" -srcfolder dmg-root -ov -format UDZO EVP-Media-macOS.dmg
+          ls -lh EVP-Media-macOS.dmg
+
+      - name: Upload DMG to v0.02 release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release upload v0.02 EVP-Media-macOS.dmg --repo "${{ github.repository }}" --clobber
