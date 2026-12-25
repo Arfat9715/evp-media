@@ -1,4 +1,6 @@
 <div align="center">
+<img src="logo.png" alt="EVP Media logo" width="180">
+
 
 <img src="assets/banner.png" alt="EVP Media free open-source media player and video player for Windows, macOS, Linux, Android and iPhone" width="100%">
 
