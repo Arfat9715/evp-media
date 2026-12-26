@@ -2,17 +2,30 @@ name: Build installers
 
 # Desktop only (Windows / macOS / Linux / Chromebook).
 # Android and iPhone are intentionally NOT built here.
+#
+# - Pushing a v* tag builds every desktop installer and attaches all
+#   of them to that tag's release.
+# - Running manually (workflow_dispatch) builds only the macOS DMGs
+#   (x64 + arm64) and Linux RPMs (x64 + arm64) and attaches just those
+#   files to the chosen existing release, leaving its other assets and
+#   release notes untouched.
 on:
   push:
     tags:
       - "v*"
   workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Existing release tag to attach the DMG/RPM files to"
+        required: true
+        default: "v0.03"
 
 permissions:
   contents: write
 
 jobs:
   windows:
+    if: github.event_name == 'push'
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
@@ -24,10 +37,6 @@ jobs:
         run: npm install
       - name: Install NSIS (for the design-3 orange-split installer)
         run: choco install nsis -y --no-progress
-      # electron-builder packs the app (win-unpacked / win-arm64-unpacked);
-      # build/installer-design3.nsi wraps it in the approved installer
-      # (orange split, invisible link to the EVP website, publisher
-      # Mohammad Arafat, bucket icon).
       - name: Build Windows x64 installer (EVP-Media-Setup.exe)
         working-directory: desktop
         shell: pwsh
@@ -40,50 +49,11 @@ jobs:
         run: |
           npx electron-builder --win dir --arm64
           & "C:\Program Files (x86)\NSIS\makensis.exe" "-DAPP_DIR=dist-installer\win-arm64-unpacked" "-DICON=icon.ico" "-DWELCOME_BMP=build\welcome.bmp" "-DHEADER_BMP=build\header.bmp" "-DOUTFILE=dist-installer\EVP-Media-Setup-ARM64.exe" build\installer-design3.nsi
-      - uses: actions/upload-artifact@v4
+      - name: Upload Windows installers
+        uses: actions/upload-artifact@v4
         with:
-          name: EVP-Media-Windows
-          path: |
-            desktop/dist-installer/EVP-Media-Setup.exe
-            desktop/dist-installer/EVP-Media-Setup-ARM64.exe
-          if-no-files-found: error
-
-  linux:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-      - name: Install rpm tooling (for .rpm packages)
-        run: sudo apt-get update && sudo apt-get install -y rpm fakeroot
-      - name: Install dependencies
-        working-directory: desktop
-        run: npm install
-      # AppImage + deb + rpm, x64 and arm64 (see desktop/package.json).
-      - name: Build Linux x64 + arm64 (AppImage/deb/rpm)
-        working-directory: desktop
-        run: npm run dist:linux
-      # Chromebook uses the same .deb inside its Linux environment,
-      # published under Chromebook names.
-      - name: Make Chromebook .deb files
-        working-directory: desktop/dist-installer
-        run: |
-          cp EVP-Media-Linux-x64.deb EVP-Media-Chromebook-x64.deb
-          cp EVP-Media-Linux-arm64.deb EVP-Media-Chromebook-arm64.deb
-          ls -la EVP-Media-Linux-* EVP-Media-Chromebook-*
-      - uses: actions/upload-artifact@v4
-        with:
-          name: EVP-Media-Linux
-          path: |
-            desktop/dist-installer/EVP-Media-Linux-x64.AppImage
-            desktop/dist-installer/EVP-Media-Linux-x64.deb
-            desktop/dist-installer/EVP-Media-Linux-x64.rpm
-            desktop/dist-installer/EVP-Media-Linux-arm64.AppImage
-            desktop/dist-installer/EVP-Media-Linux-arm64.deb
-            desktop/dist-installer/EVP-Media-Linux-arm64.rpm
-            desktop/dist-installer/EVP-Media-Chromebook-x64.deb
-            desktop/dist-installer/EVP-Media-Chromebook-arm64.deb
+          name: installers-windows
+          path: desktop/dist-installer/*.exe
           if-no-files-found: error
 
   macos:
@@ -96,47 +66,91 @@ jobs:
       - name: Install dependencies
         working-directory: desktop
         run: npm install
-      # dmg + zip for both Intel (x64) and Apple Silicon (arm64), unsigned.
-      - name: Build macOS dmg + zip (x64 + arm64, unsigned)
+      - name: Generate icon.icns from icon.png
         working-directory: desktop
-        run: npm run dist:mac
+        run: |
+          mkdir -p icon.iconset
+          for size in 16 32 64 128 256 512; do
+            sips -z $size $size icon.png --out "icon.iconset/icon_${size}x${size}.png" > /dev/null
+            sips -z $((size * 2)) $((size * 2)) icon.png --out "icon.iconset/icon_${size}x${size}@2x.png" > /dev/null
+          done
+          iconutil -c icns icon.iconset -o icon.icns
+          ls -la icon.icns
+      - name: Build macOS DMG + zip (arm64 + x64)
+        working-directory: desktop
         env:
           CSC_IDENTITY_AUTO_DISCOVERY: "false"
-      - uses: actions/upload-artifact@v4
+        run: npx electron-builder --mac dmg zip --arm64 --x64
+      - name: List macOS packages
+        run: ls -la desktop/dist-installer/
+      - name: Upload macOS packages
+        uses: actions/upload-artifact@v4
         with:
-          name: EVP-Media-macOS
+          name: installers-macos
           path: |
-            desktop/dist-installer/EVP-Media-macOS-x64.dmg
-            desktop/dist-installer/EVP-Media-macOS-x64.zip
-            desktop/dist-installer/EVP-Media-macOS-arm64.dmg
-            desktop/dist-installer/EVP-Media-macOS-arm64.zip
+            desktop/dist-installer/*.dmg
+            desktop/dist-installer/*.zip
+          if-no-files-found: error
+
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install dependencies
+        working-directory: desktop
+        run: npm install
+      - name: Install RPM build tools
+        run: sudo apt-get update && sudo apt-get install -y rpm fakeroot
+      - name: Build Linux AppImage + deb + rpm (x64 + arm64)
+        working-directory: desktop
+        run: npx electron-builder --linux AppImage deb rpm --x64 --arm64
+      - name: Make Chromebook packages
+        working-directory: desktop
+        run: |
+          cp dist-installer/EVP-Media-Linux-x64.deb dist-installer/EVP-Media-Chromebook-x64.deb
+          cp dist-installer/EVP-Media-Linux-arm64.deb dist-installer/EVP-Media-Chromebook-arm64.deb
+          ls -la dist-installer/
+      - name: Upload Linux packages
+        uses: actions/upload-artifact@v4
+        with:
+          name: installers-linux
+          path: |
+            desktop/dist-installer/*.AppImage
+            desktop/dist-installer/*.deb
+            desktop/dist-installer/*.rpm
           if-no-files-found: error
 
   release:
-    needs: [windows, linux, macos]
-    if: startsWith(github.ref, 'refs/tags/')
+    needs: [windows, macos, linux]
+    if: >-
+      always() && !cancelled() &&
+      needs.macos.result == 'success' &&
+      needs.linux.result == 'success' &&
+      (github.event_name == 'workflow_dispatch' || needs.windows.result == 'success')
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/download-artifact@v4
+      - name: Download built installers
+        uses: actions/download-artifact@v4
         with:
-          path: artifacts
-          merge-multiple: true
-      - name: Attach desktop installers to the GitHub Release
+          pattern: installers-*
+          path: release-assets
+      - name: List files to attach
+        run: find release-assets -type f | sort
+      - name: Attach DMG/RPM to existing release
+        if: github.event_name == 'workflow_dispatch'
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: ${{ inputs.release_tag }}
+          fail_on_unmatched_files: true
           files: |
-            artifacts/EVP-Media-Setup.exe
-            artifacts/EVP-Media-Setup-ARM64.exe
-            artifacts/EVP-Media-macOS-x64.dmg
-            artifacts/EVP-Media-macOS-x64.zip
-            artifacts/EVP-Media-macOS-arm64.dmg
-            artifacts/EVP-Media-macOS-arm64.zip
-            artifacts/EVP-Media-Linux-x64.AppImage
-            artifacts/EVP-Media-Linux-x64.deb
-            artifacts/EVP-Media-Linux-x64.rpm
-            artifacts/EVP-Media-Linux-arm64.AppImage
-            artifacts/EVP-Media-Linux-arm64.deb
-            artifacts/EVP-Media-Linux-arm64.rpm
-            artifacts/EVP-Media-Chromebook-x64.deb
-            artifacts/EVP-Media-Chromebook-arm64.deb
-          generate_release_notes: true
+            release-assets/**/*.dmg
+            release-assets/**/*.rpm
+      - name: Attach all installers to tag release
+        if: github.event_name == 'push'
+        uses: softprops/action-gh-release@v2
+        with:
+          fail_on_unmatched_files: true
+          files: release-assets/**/*
