@@ -1,0 +1,142 @@
+name: Build installers
+
+# Desktop only (Windows / macOS / Linux / Chromebook).
+# Android and iPhone are intentionally NOT built here.
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install dependencies
+        working-directory: desktop
+        run: npm install
+      - name: Install NSIS (for the design-3 orange-split installer)
+        run: choco install nsis -y --no-progress
+      # electron-builder packs the app (win-unpacked / win-arm64-unpacked);
+      # build/installer-design3.nsi wraps it in the approved installer
+      # (orange split, invisible link to the EVP website, publisher
+      # Mohammad Arafat, bucket icon).
+      - name: Build Windows x64 installer (EVP-Media-Setup.exe)
+        working-directory: desktop
+        shell: pwsh
+        run: |
+          npx electron-builder --win dir --x64
+          & "C:\Program Files (x86)\NSIS\makensis.exe" "-DAPP_DIR=dist-installer\win-unpacked" "-DICON=icon.ico" "-DWELCOME_BMP=build\welcome.bmp" "-DHEADER_BMP=build\header.bmp" "-DOUTFILE=dist-installer\EVP-Media-Setup.exe" build\installer-design3.nsi
+      - name: Build Windows ARM64 installer (EVP-Media-Setup-ARM64.exe)
+        working-directory: desktop
+        shell: pwsh
+        run: |
+          npx electron-builder --win dir --arm64
+          & "C:\Program Files (x86)\NSIS\makensis.exe" "-DAPP_DIR=dist-installer\win-arm64-unpacked" "-DICON=icon.ico" "-DWELCOME_BMP=build\welcome.bmp" "-DHEADER_BMP=build\header.bmp" "-DOUTFILE=dist-installer\EVP-Media-Setup-ARM64.exe" build\installer-design3.nsi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: EVP-Media-Windows
+          path: |
+            desktop/dist-installer/EVP-Media-Setup.exe
+            desktop/dist-installer/EVP-Media-Setup-ARM64.exe
+          if-no-files-found: error
+
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install rpm tooling (for .rpm packages)
+        run: sudo apt-get update && sudo apt-get install -y rpm fakeroot
+      - name: Install dependencies
+        working-directory: desktop
+        run: npm install
+      # AppImage + deb + rpm, x64 and arm64 (see desktop/package.json).
+      - name: Build Linux x64 + arm64 (AppImage/deb/rpm)
+        working-directory: desktop
+        run: npm run dist:linux
+      # Chromebook uses the same .deb inside its Linux environment,
+      # published under Chromebook names.
+      - name: Make Chromebook .deb files
+        working-directory: desktop/dist-installer
+        run: |
+          cp EVP-Media-Linux-x64.deb EVP-Media-Chromebook-x64.deb
+          cp EVP-Media-Linux-arm64.deb EVP-Media-Chromebook-arm64.deb
+          ls -la EVP-Media-Linux-* EVP-Media-Chromebook-*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: EVP-Media-Linux
+          path: |
+            desktop/dist-installer/EVP-Media-Linux-x64.AppImage
+            desktop/dist-installer/EVP-Media-Linux-x64.deb
+            desktop/dist-installer/EVP-Media-Linux-x64.rpm
+            desktop/dist-installer/EVP-Media-Linux-arm64.AppImage
+            desktop/dist-installer/EVP-Media-Linux-arm64.deb
+            desktop/dist-installer/EVP-Media-Linux-arm64.rpm
+            desktop/dist-installer/EVP-Media-Chromebook-x64.deb
+            desktop/dist-installer/EVP-Media-Chromebook-arm64.deb
+          if-no-files-found: error
+
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install dependencies
+        working-directory: desktop
+        run: npm install
+      # dmg + zip for both Intel (x64) and Apple Silicon (arm64), unsigned.
+      - name: Build macOS dmg + zip (x64 + arm64, unsigned)
+        working-directory: desktop
+        run: npm run dist:mac
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: "false"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: EVP-Media-macOS
+          path: |
+            desktop/dist-installer/EVP-Media-macOS-x64.dmg
+            desktop/dist-installer/EVP-Media-macOS-x64.zip
+            desktop/dist-installer/EVP-Media-macOS-arm64.dmg
+            desktop/dist-installer/EVP-Media-macOS-arm64.zip
+          if-no-files-found: error
+
+  release:
+    needs: [windows, linux, macos]
+    if: startsWith(github.ref, 'refs/tags/')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          merge-multiple: true
+      - name: Attach desktop installers to the GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            artifacts/EVP-Media-Setup.exe
+            artifacts/EVP-Media-Setup-ARM64.exe
+            artifacts/EVP-Media-macOS-x64.dmg
+            artifacts/EVP-Media-macOS-x64.zip
+            artifacts/EVP-Media-macOS-arm64.dmg
+            artifacts/EVP-Media-macOS-arm64.zip
+            artifacts/EVP-Media-Linux-x64.AppImage
+            artifacts/EVP-Media-Linux-x64.deb
+            artifacts/EVP-Media-Linux-x64.rpm
+            artifacts/EVP-Media-Linux-arm64.AppImage
+            artifacts/EVP-Media-Linux-arm64.deb
+            artifacts/EVP-Media-Linux-arm64.rpm
+            artifacts/EVP-Media-Chromebook-x64.deb
+            artifacts/EVP-Media-Chromebook-arm64.deb
+          generate_release_notes: true
