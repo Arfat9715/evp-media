@@ -69,7 +69,7 @@ jobs:
       - name: Generate icon.icns from icon.png
         working-directory: desktop
         run: |
-          mkdir -p icon.iconset
+          cp ../logo.png icon.png && mkdir -p icon.iconset
           for size in 16 32 64 128 256 512; do
             sips -z $size $size icon.png --out "icon.iconset/icon_${size}x${size}.png" > /dev/null
             sips -z $((size * 2)) $((size * 2)) icon.png --out "icon.iconset/icon_${size}x${size}@2x.png" > /dev/null
