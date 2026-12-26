@@ -1,43 +1,65 @@
 {
   "name": "evp-media",
-  "version": "1.0.0",
-  "description": "EVP Media - free open-source video and audio player",
+  "version": "0.2.0",
+  "description": "EVP Media (Every Video Player Media) - free open-source media player by Mohammad Arafat",
   "main": "main.js",
-  "author": "Mohammad Arafat",
-  "license": "MIT",
   "scripts": {
     "start": "electron .",
-    "dist": "electron-builder",
-    "dist:win": "electron-builder --win",
-    "dist:linux": "electron-builder --linux",
-    "dist:mac": "electron-builder --mac"
+    "dist:win": "npm run dist:win:x64 && npm run dist:win:arm64",
+    "dist:win:installer": "npm run dist:win",
+    "pack:win": "electron-packager . \"EVP Media\" --platform=win32 --arch=x64 --out=dist-packager --overwrite --asar.unpackDir=vendor --icon=icon.ico",
+    "dist:linux": "electron-builder --linux AppImage deb rpm --x64 --arm64",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dist:win:x64": "electron-builder --win nsis --x64 -c.nsis.artifactName=EVP-Media-Setup.exe",
+    "dist:win:arm64": "electron-builder --win nsis --arm64 -c.nsis.artifactName=EVP-Media-Setup-ARM64.exe",
+    "dist:mac": "electron-builder --mac dmg zip --x64 --arm64"
   },
+  "keywords": [],
+  "author": {
+    "name": "Mohammad Arafat",
+    "email": "arfat.fack@yahoo.com"
+  },
+  "license": "MIT",
   "devDependencies": {
+    "@electron/packager": "^20.3.1",
     "electron": "^45.8.2",
     "electron-builder": "^26.18.0"
   },
+  "productName": "EVP Media",
   "build": {
     "appId": "com.arafatquest.evpmedia",
     "productName": "EVP Media",
     "files": [
       "main.js",
+      "preload.js",
       "index.html",
       "icon.png",
-      "package.json"
+      "package.json",
+      "vendor/**"
+    ],
+    "asarUnpack": [
+      "vendor/**"
     ],
     "directories": {
-      "output": "dist"
+      "output": "dist-installer"
     },
     "win": {
       "target": [
         {
           "target": "nsis",
           "arch": [
-            "x64"
+            "x64",
+            "arm64"
           ]
         }
       ],
-      "icon": "icon.ico"
+      "icon": "icon.ico",
+      "signExecutable": false,
+      "legalTrademarks": "EVP Media",
+      "requestedExecutionLevel": "asInvoker",
+      "signtoolOptions": {
+        "publisherName": "Mohammad Arafat"
+      }
     },
     "nsis": {
       "oneClick": false,
@@ -51,34 +73,170 @@
       "uninstallerIcon": "icon.ico",
       "installerHeaderIcon": "icon.ico",
       "deleteAppDataOnUninstall": false,
-      "runAfterFinish": true
+      "runAfterFinish": true,
+      "allowElevation": true,
+      "displayLanguageSelector": false,
+      "installerLanguages": [
+        "en_US"
+      ],
+      "language": "1033",
+      "menuCategory": "EVP Media",
+      "uninstallDisplayName": "EVP Media",
+      "warningsAsErrors": false
     },
+    "fileAssociations": [
+      {
+        "ext": [
+          "mp4",
+          "mkv",
+          "avi",
+          "mov",
+          "webm",
+          "wmv",
+          "flv",
+          "m4v",
+          "mpg",
+          "mpeg",
+          "ts",
+          "m2ts",
+          "3gp",
+          "ogv",
+          "mp3",
+          "wav",
+          "flac",
+          "ogg",
+          "m4a",
+          "aac",
+          "opus",
+          "wma"
+        ],
+        "name": "EVP Media file",
+        "description": "Video and audio file",
+        "role": "Viewer",
+        "icon": "icon.ico"
+      }
+    ],
     "linux": {
       "target": [
-        "AppImage",
-        "deb"
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        },
+        {
+          "target": "deb",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        },
+        {
+          "target": "rpm",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ],
+      "mimeTypes": [
+        "video/mp4",
+        "video/x-matroska",
+        "video/x-msvideo",
+        "video/quicktime",
+        "video/webm",
+        "video/x-ms-wmv",
+        "video/x-flv",
+        "video/mpeg",
+        "video/mp2t",
+        "video/3gpp",
+        "video/ogg",
+        "audio/mpeg",
+        "audio/wav",
+        "audio/flac",
+        "audio/ogg",
+        "audio/mp4",
+        "audio/aac",
+        "audio/opus",
+        "audio/x-ms-wma"
       ],
       "category": "AudioVideo",
       "icon": "icon.png",
-      "artifactName": "EVP-Media.${ext}",
-      "maintainer": "Mohammad Arafat"
+      "maintainer": "Mohammad Arafat <arfat.fack@yahoo.com>",
+      "artifactName": "EVP-Media-Linux-${arch}.${ext}"
     },
     "mac": {
+      "extendInfo": {
+        "CFBundleDocumentTypes": [
+          {
+            "CFBundleTypeName": "Video and audio file",
+            "CFBundleTypeRole": "Viewer",
+            "LSHandlerRank": "Alternate",
+            "CFBundleTypeExtensions": [
+              "mp4",
+              "mkv",
+              "avi",
+              "mov",
+              "webm",
+              "wmv",
+              "flv",
+              "m4v",
+              "mpg",
+              "mpeg",
+              "ts",
+              "m2ts",
+              "3gp",
+              "ogv",
+              "mp3",
+              "wav",
+              "flac",
+              "ogg",
+              "m4a",
+              "aac",
+              "opus",
+              "wma"
+            ]
+          }
+        ]
+      },
+      "icon": "icon.icns",
+      "identity": null,
       "target": [
         {
           "target": "dmg",
           "arch": [
-            "arm64",
-            "x64"
+            "x64",
+            "arm64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "x64",
+            "arm64"
           ]
         }
       ],
-      "icon": "icon.icns",
-      "category": "public.app-category.entertainment"
+      "artifactName": "EVP-Media-macOS-${arch}.${ext}",
+      "category": "public.app-category.video",
+      "hardenedRuntime": false
+    },
+    "copyright": "Copyright \u00a9 2026 Mohammad Arafat",
+    "toolsets": {
+      "wine": "1.0.1"
+    },
+    "deb": {
+      "maintainer": "Mohammad Arafat <arfat.fack@yahoo.com>"
+    },
+    "rpm": {
+      "maintainer": "Mohammad Arafat <arfat.fack@yahoo.com>"
     },
     "dmg": {
-      "title": "EVP Media",
-      "artifactName": "EVP-Media-macOS.${ext}"
+      "artifactName": "EVP-Media-macOS-${arch}.${ext}",
+      "icon": "icon.icns",
+      "title": "EVP Media"
     }
-  }
+  },
+  "homepage": "https://github.com/Arfat9715/evp-media"
 }
