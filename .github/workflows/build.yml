@@ -110,7 +110,7 @@ jobs:
       - name: Make Chromebook packages
         working-directory: desktop
         run: |
-          cp dist-installer/EVP-Media-Linux-x64.deb dist-installer/EVP-Media-Chromebook-x64.deb
+          mv dist-installer/EVP-Media-Linux-x86_64.rpm dist-installer/EVP-Media-Linux-x64.rpm && mv dist-installer/EVP-Media-Linux-aarch64.rpm dist-installer/EVP-Media-Linux-arm64.rpm && mv dist-installer/EVP-Media-Linux-x86_64.AppImage dist-installer/EVP-Media-Linux-x64.AppImage && mv dist-installer/EVP-Media-Linux-amd64.deb dist-installer/EVP-Media-Linux-x64.deb && cp dist-installer/EVP-Media-Linux-x64.deb dist-installer/EVP-Media-Chromebook-x64.deb
           cp dist-installer/EVP-Media-Linux-arm64.deb dist-installer/EVP-Media-Chromebook-arm64.deb
           ls -la dist-installer/
       - name: Upload Linux packages
