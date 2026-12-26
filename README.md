@@ -1,8 +1,8 @@
 <div align="center">
-<img src="logo.png" alt="EVP Media logo" width="180">
 
+<img src="logo.png" alt="EVP Media logo" width="140">
 
-<img src="assets/banner.png?v=bucket" alt="EVP Media free open-source media player and video player for Windows, macOS, Linux, Android and iPhone" width="100%">
+<img src="assets/banner.png" alt="EVP Media free open-source media player and video player for Windows, macOS, Linux, Android and iPhone" width="100%">
 
 # EVP Media — Free Open-Source Media Player
 
@@ -54,18 +54,79 @@ you.
 
 ## Download
 
-Get the ready-made files from the [Releases](../../releases) page, or build
-from source (see [Build from source](#build-from-source)).
+Desktop files come from the
+[latest release](https://github.com/Arfat9715/evp-media/releases/latest)
+(direct links below), or build from source
+(see [Build from source](#build-from-source)).
+Android/iPhone stay on the v0.02 release for now and are linked as such.
+
+### Windows
 
 | Your device | File to download | How to install |
 |---|---|---|
-| **Windows** | `EVP-Media-Setup.exe` | Double-click it. It installs for your user only (no admin needed) and creates Desktop and Start Menu shortcuts. |
-| **macOS** (Apple Silicon) | `EVP-Media-macOS.zip` | Unzip it, then drag **EVP Media.app** into Applications. This is a zip of the app, not a `.dmg`. |
-| **Linux** (any distro) | `EVP-Media-Linux.AppImage` | Make it executable (`chmod +x EVP-Media-Linux.AppImage`), then double-click / run it. No installation needed. |
-| **Linux** (Ubuntu/Debian) | `EVP-Media-Linux.deb` | Run `sudo apt install ./EVP-Media-Linux.deb`. |
-| **Android** | `EVP-Media-Android.apk` | Open the file on your phone, allow installs from your browser/file manager once, then allow video permission on first open — your gallery loads automatically by folder. |
-| **iPhone / iPad** | `EVP-Media-Web.html` | Open it in Safari, tap **Share → Add to Home Screen**. It then opens like an app. There is no App Store version (see [Honest limits](#honest-limits)). |
-| **Any device (web)** | `EVP-Media-Web.html` | Open it in any modern browser. One single file, no server, no installation. |
+| **Windows** (64-bit) | [`EVP-Media-Setup.exe`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Setup.exe) | Double-click it. It installs for your user only (no admin needed) and creates Desktop and Start Menu shortcuts; EVP Media also appears in "Open with". |
+| **Windows ARM64** | [`EVP-Media-Setup-ARM64.exe`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Setup-ARM64.exe) | Same as above, for ARM64 Windows PCs. |
+
+### macOS
+
+| Your device | File to download | How to install |
+|---|---|---|
+| **macOS** (Apple Silicon) | [`EVP-Media-macOS-arm64.dmg`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-macOS-arm64.dmg) · [`.zip`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-macOS-arm64.zip) | Open the .dmg (or unzip) and drag **EVP Media.app** into Applications. First open: right-click → Open. |
+| **macOS** (Intel) | [`EVP-Media-macOS-x64.dmg`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-macOS-x64.dmg) · [`.zip`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-macOS-x64.zip) | Same as above, for Intel Macs. |
+
+### Linux
+
+| Your device | File to download | How to install |
+|---|---|---|
+| **Linux x64** (any distro) | [`EVP-Media-Linux-x64.AppImage`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Linux-x64.AppImage) | Make it executable (`chmod +x EVP-Media-Linux-x64.AppImage`), then double-click / run it. No installation needed. |
+| **Linux x64** (Ubuntu/Debian) | [`EVP-Media-Linux-x64.deb`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Linux-x64.deb) | Run `sudo apt install ./EVP-Media-Linux-x64.deb`. |
+| **Linux x64** (Fedora/RHEL) | [`EVP-Media-Linux-x64.rpm`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Linux-x64.rpm) | Run `sudo dnf install ./EVP-Media-Linux-x64.rpm`. |
+| **Linux ARM64** (any distro) | [`EVP-Media-Linux-arm64.AppImage`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Linux-arm64.AppImage) | Make it executable, then double-click / run it. |
+| **Linux ARM64** (Ubuntu/Debian) | [`EVP-Media-Linux-arm64.deb`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Linux-arm64.deb) | Run `sudo apt install ./EVP-Media-Linux-arm64.deb`. |
+| **Linux ARM64** (Fedora/RHEL) | [`EVP-Media-Linux-arm64.rpm`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Linux-arm64.rpm) | Run `sudo dnf install ./EVP-Media-Linux-arm64.rpm`. |
+
+### Chromebook
+
+Turn on the Linux development environment first
+(Settings → Advanced → Developers → Linux), then double-click the .deb
+or install it from the Linux terminal.
+
+| Your device | File to download | How to install |
+|---|---|---|
+| **Chromebook** (64-bit) | [`EVP-Media-Chromebook-x64.deb`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Chromebook-x64.deb) | `sudo apt install ./EVP-Media-Chromebook-x64.deb` |
+| **Chromebook** (ARM64) | [`EVP-Media-Chromebook-arm64.deb`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Chromebook-arm64.deb) | `sudo apt install ./EVP-Media-Chromebook-arm64.deb` |
+
+### Android / iPhone (v0.02, unchanged this round)
+
+| Your device | File to download | How to install |
+|---|---|---|
+| **Android** | [`EVP-Media-Android.apk`](https://github.com/Arfat9715/evp-media/releases/download/v0.02/EVP-Media-Android.apk) | Open the file on your phone, allow installs from your browser/file manager once, then allow video permission on first open — your gallery loads automatically by folder. |
+| **iPhone / iPad** | [`EVP-Media-Web.html`](https://github.com/Arfat9715/evp-media/releases/download/v0.02/EVP-Media-Web.html) | Open it in Safari, tap **Share → Add to Home Screen**. It then opens like an app. There is no App Store version (see [Honest limits](#honest-limits)). |
+| **Any device (web)** | [`EVP-Media-Web.html`](https://github.com/Arfat9715/evp-media/releases/download/v0.02/EVP-Media-Web.html) | Open it in any modern browser. One single file, no server, no installation. |
+
+### One-command install (Windows / macOS / Linux)
+
+Copy the one command for your device, paste it into your terminal, press
+Enter — it downloads the right file for your CPU from the latest release
+and installs it by itself.
+
+**Windows** (PowerShell):
+
+```powershell
+irm https://evp-media.pages.dev/install.ps1 | iex
+```
+
+**macOS** (Terminal):
+
+```bash
+curl -fsSL https://evp-media.pages.dev/install.sh | sh
+```
+
+**Linux** (Terminal — picks .deb, .rpm or AppImage for your distro):
+
+```bash
+curl -fsSL https://evp-media.pages.dev/install-linux.sh | sh
+```
 
 ### First-open warnings (normal for free unsigned apps)
 
@@ -208,8 +269,8 @@ EVP Media is honest about what a free player can and cannot do:
   signed with paid certificates, hence the first-open warnings above. The
   Android APK is signed with the project release key for direct install; store distribution still needs
   the Play Store.
-- **macOS file:** the current macOS download is a zip of `EVP Media.app`
-  for Apple Silicon, not a `.dmg`.
+- **macOS file:** the macOS downloads are a `.dmg` and a `.zip` of
+  `EVP Media.app` for both Apple Silicon (arm64) and Intel (x64), unsigned.
 - **Performance:** 4K/8K and 60–120 fps smoothness depends on your device's
   GPU/decoder. Very large files seek as fast as the decoder allows.
 - **Background audio:** in a browser tab, some phones pause audio when the
@@ -223,9 +284,9 @@ EVP Media is honest about what a free player can and cannot do:
 cd desktop
 npm install
 npm start            # run in development
-npm run dist:win     # Windows NSIS installer -> EVP-Media-Setup.exe
-npm run dist:linux   # Linux AppImage + deb
-npm run dist:mac     # macOS build (run on a Mac)
+npm run dist:win     # Windows NSIS installers -> EVP-Media-Setup.exe + EVP-Media-Setup-ARM64.exe
+npm run dist:linux   # Linux AppImage + deb + rpm, x64 and arm64
+npm run dist:mac     # macOS dmg + zip, x64 and arm64 (run on a Mac)
 ```
 
 ### Android
@@ -247,10 +308,12 @@ Details in [`ios/README.md`](ios/README.md).
 
 ### Automatic builds
 
-Pushing a version tag (for example `v0.02`) runs
+Pushing a version tag runs
 [`.github/workflows/build.yml`](.github/workflows/build.yml), which builds
-the Windows installer, Linux AppImage/deb, macOS app, and Android APK on
-GitHub runners and attaches them to a GitHub Release.
+the desktop files on GitHub runners — Windows x64 + ARM64 installers,
+macOS x64 + arm64 dmg/zip, Linux x64 + arm64 AppImage/deb/rpm and the
+Chromebook .deb files — and attaches them to a GitHub Release.
+(Android/iPhone are not part of this workflow.)
 
 ## Project layout
 
