@@ -2,7 +2,7 @@
 
 <img src="logo.png" alt="EVP Media logo" width="140">
 
-<img src="assets/banner.png" alt="EVP Media free open-source media player and video player for Windows, macOS, Linux, Android and iPhone" width="100%">
+<img src="assets/evp-media-demo.svg" alt="EVP Media — Every Video Player Media animated demo: free open-source media player for Windows, macOS, Linux, Android, iPhone and the web" width="100%">
 
 # EVP Media — Free Open-Source Media Player
 
