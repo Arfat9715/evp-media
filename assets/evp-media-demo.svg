@@ -1,0 +1,403 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" fill="#fff" role="img" aria-label="EVP Media (Every Video Player Media): free, open-source media player for Windows, macOS, Linux, Chromebook, Android, iPhone and web" xmlns:c2pa="http://c2pa.org/manifest">
+<title>EVP Media - Every Video Player Media</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,'Noto Sans Bengali',sans-serif}
+.sc{opacity:0;animation:sc 24s linear infinite}
+.s1{opacity:1}
+@keyframes sc{0%{opacity:0}2%,23%{opacity:1}25%,100%{opacity:0}}
+.dot{animation:dot 24s linear infinite;opacity:0}
+@keyframes dot{0%{opacity:0}2%,23%{opacity:1}25%,100%{opacity:0}}
+.fill{transform-box:fill-box;transform-origin:left;animation:fill 24s linear infinite}
+@keyframes fill{0%{transform:scaleX(0)}25%,100%{transform:scaleX(1)}}
+.prog{transform-box:fill-box;transform-origin:left;animation:prog 24s linear infinite}
+@keyframes prog{0%{transform:scaleX(.82)}25%,100%{transform:scaleX(1)}}
+.knob{animation:knob 24s linear infinite}
+@keyframes knob{0%{transform:translateX(0)}25%,100%{transform:translateX(78px)}}
+.drift{animation:drift 24s linear infinite;transform-origin:640px 345px}
+@keyframes drift{0%{transform:scale(1)}25%,100%{transform:scale(1.07)}}
+.grow{transform-box:fill-box;transform-origin:left;animation:grow 24s linear infinite}
+@keyframes grow{0%{transform:scaleX(1)}25%,100%{transform:scaleX(1.17)}}
+.thick{transform-box:fill-box;transform-origin:center;animation:thick 24s ease infinite}
+@keyframes thick{0%,10%{transform:scaleY(1)}12%,22%{transform:scaleY(2.4)}23%,100%{transform:scaleY(1)}}
+.hov{opacity:0;animation:hov 24s ease infinite}
+@keyframes hov{0%,10%{opacity:0;transform:translateX(-90px)}12%{opacity:1}21%{opacity:1;transform:translateX(50px)}23%,100%{opacity:0;transform:translateX(50px)}}
+.t{opacity:0;animation:t 24s step-end infinite}
+@keyframes t{0%{opacity:1}4.17%,100%{opacity:0}}
+.a{animation:a 24s step-end infinite}
+.b{opacity:0;animation:b 24s step-end infinite}
+@keyframes a{0%{opacity:1}12%,100%{opacity:0}}
+@keyframes b{0%{opacity:0}12%{opacity:1}25%,100%{opacity:0}}
+.sel{animation:sel 24s ease infinite}
+@keyframes sel{0%,10%{transform:translateY(0)}13%,100%{transform:translateY(34px)}}
+.eq{transform-box:fill-box;transform-origin:bottom;animation:eq 1.2s ease-in-out infinite alternate}
+@keyframes eq{from{transform:scaleY(.45)}to{transform:scaleY(1)}}
+.perm{animation:perm 24s ease infinite}
+@keyframes perm{0%,9%{opacity:1}11%,100%{opacity:0}}
+.tap{opacity:0;transform-box:fill-box;transform-origin:center;animation:tap 24s ease-out infinite}
+@keyframes tap{0%,6.5%{opacity:0;transform:scale(.3)}7.5%{opacity:.8}10%,100%{opacity:0;transform:scale(1.6)}}
+.in{opacity:0;animation:in 24s ease infinite}
+@keyframes in{0%,10%{opacity:0;transform:translateY(14px)}13%,100%{opacity:1;transform:translateY(0)}}
+.glow{opacity:0;animation:glow 3.5s linear infinite}
+@keyframes glow{0%{opacity:0}7%{opacity:1}20%,100%{opacity:0}}
+.s1,.s1 *,.d1{animation-delay:-.6s}
+.s2,.s2 *,.d2{animation-delay:-18.6s}
+.s3,.s3 *,.d3{animation-delay:-12.6s}
+.s4,.s4 *,.d4{animation-delay:-6.6s}
+.q0{font-size:14px;font-weight:600}.q1{font-size:12px;fill:#8f8179;text-anchor:end}.q2{font-size:11px;text-anchor:middle}.q3{font-size:12px;fill:#e9d9cd}.q4{font-size:10px;fill:#b9aaa0;text-anchor:middle}.q5{font-size:22px;font-weight:700}.q6{font-size:13px;fill:#b9aaa0}.q7{font-size:15px;font-weight:700;text-anchor:middle}.q8{font-size:12px;font-weight:600}.q9{font-size:11px;fill:#b9aaa0}.q10{font-size:12px;font-weight:600;text-anchor:middle}.q11{font-size:11px;fill:#ff9a3d;font-weight:700;letter-spacing:1.5px}.q13{font-size:10px;font-weight:700;text-anchor:middle}.q14{font-size:12px;fill:#f3dfd0;text-anchor:end}.q15{font-size:15px;fill:#e9d9cd;font-weight:600}.q16{font-size:15px;fill:#ff9a3d;font-weight:600}.q17{font-size:13px;font-weight:700}.q18{font-size:12px;fill:#b9aaa0}.q19{font-size:18px;text-anchor:middle}.q20{font-size:13px;fill:#e9d9cd}.q21{font-size:13px;font-weight:600;text-anchor:end}</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d120b"/><stop offset="1" stop-color="#0e0b0a"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#ff7a1a" stop-opacity=".32"/><stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/></radialGradient>
+<linearGradient id="or" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#f26100"/></linearGradient>
+<linearGradient id="shade" x1="0" x2="1"><stop stop-color="#5a1e00" stop-opacity=".3"/><stop offset=".35" stop-color="#fff" stop-opacity=".12"/><stop offset=".65" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#5a1e00" stop-opacity=".35"/></linearGradient>
+<linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1b2145"/><stop offset=".45" stop-color="#9a4a5c"/><stop offset=".72" stop-color="#ffab57"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0d2b45"/><stop offset=".65" stop-color="#6fb3c4"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#20352f"/><stop offset=".65" stop-color="#c9b47a"/></linearGradient>
+<symbol id="v1" viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><path fill="url(#dusk)" d="M0 0H160V90H0z"/><circle cx="104" cy="45" r="9" fill="#ffe3a6"/><path fill="#6d3a50" d="M0 58 28 40 48 53 70 37 98 58 125 46 160 60V90H0z"/><path fill="#38213a" d="M0 62 22 52 52 64 84 50 112 65 140 55 160 62V90H0z"/><path fill="#1a1426" d="M0 66H160V90H0z"/><path stroke="#ffb866" stroke-width=".7" opacity=".7" d="M94 68h20M98 71h12M101 74h7"/></symbol>
+<symbol id="v2" viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><path fill="url(#sea)" d="M0 0H160V90H0z"/><circle cx="42" cy="30" r="10" fill="#fff1d0"/><path fill="#14506a" d="M0 56Q40 48 80 57T160 54V90H0z"/><path fill="#0b3248" d="M0 70Q50 60 100 72T160 68V90H0z"/></symbol>
+<symbol id="v3" viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><path fill="url(#wood)" d="M0 0H160V90H0z"/><path fill="#3d5a41" d="M0 62 18 34 34 60 52 26 74 62 92 40 108 64 130 30 160 62V90H0z"/><path fill="#16261d" d="M0 74 24 54 46 72 72 56 100 76 128 52 160 72V90H0z"/></symbol>
+<symbol id="logo" viewBox="0 0 100 112"><g fill="#ffe2a3"><circle cx="24" cy="32" r="12"/><circle cx="42" cy="21" r="13"/><circle cx="62" cy="19" r="14"/><circle cx="78" cy="32" r="12"/></g><g fill="#fff8e8"><circle cx="32" cy="36" r="10"/><circle cx="33" cy="22" r="8"/><circle cx="50" cy="31" r="13"/><circle cx="55" cy="13" r="9"/><circle cx="69" cy="33" r="11"/><circle cx="73" cy="23" r="7"/></g><path fill="#fff" d="M14 43H86L74 108Q50 113 26 108z"/><path fill="url(#or)" d="M14 43h10.3l8.6 66.2-6.9-1.2zM34.6 43h10.3l1.7 67.4-6.9-.5zM55.1 43h10.3l-5 66.9-7 .5zM75.7 43H86L74 108l-6.9 1.2z"/><path fill="url(#shade)" d="M14 43H86L74 108Q50 113 26 108z"/><rect x="10" y="39" width="80" height="11" rx="5.5" fill="url(#or)"/><rect x="14" y="41" width="72" height="2.5" rx="1.2" fill="#fff" opacity=".75"/></symbol>
+<symbol id="folder" viewBox="0 0 24 20"><path fill="url(#or)" d="M2 1h7l3 3h10a2 2 0 012 2v12a2 2 0 01-2 2H2a2 2 0 01-2-2V3a2 2 0 012-2z"/></symbol>
+<clipPath id="c1"><rect x="100" y="162" width="1080" height="366"/></clipPath>
+<clipPath id="c2"><rect x="100" y="162" width="700" height="366"/></clipPath>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="url(#bg)"/>
+<ellipse cx="180" cy="40" rx="430" ry="260" fill="url(#halo)"/><ellipse cx="1160" cy="700" rx="460" ry="250" fill="url(#halo)"/>
+<use href="#logo" x="80" y="20" width="80" height="90"/>
+<text x="176" y="72" font-size="52" font-weight="800">EVP <tspan fill="#ff8a24">Media</tspan></text>
+<text x="179" y="100" font-size="17" fill="#e9d9cd">Every Video Player Media  ·  so nobody is left out</text>
+<rect x="900" y="36" width="300" height="34" rx="17" fill="url(#or)"/>
+<text x="1050" y="58" font-size="14" font-weight="700" text-anchor="middle">FREE · OPEN SOURCE · MIT</text>
+<text x="1200" y="97" font-size="15" fill="#e9d9cd" text-anchor="end">Plays every video format</text>
+<g class="sc s1">
+<rect x="99" y="127" width="1082" height="492" rx="14" fill="#4a3428"/>
+<rect x="100" y="128" width="1080" height="490" rx="13" fill="#151110"/>
+<use href="#logo" x="112" y="134" width="20" height="22"/>
+<text class="q17" x="138" y="150">EVP Media</text>
+<text class="q18" x="228" y="150" xml:space="preserve">File     Playback     Audio     Video     Subtitles     Help</text>
+<text class="q1" x="1088" y="150">Golden Hour.mkv</text>
+<path d="M1116 146h10M1138 140h9v9h-9zM1159 141l9 9m0-9l-9 9" stroke="#b9aaa0" fill="none"/>
+<g clip-path="url(#c1)"><g class="drift">
+<use href="#v1" x="100" y="162" width="1080" height="366"/>
+</g></g>
+<rect x="430" y="478" width="420" height="34" rx="6" fill="#000" opacity=".66"/>
+<text class="q19" x="640" y="501">We made it — just before the sun went down.</text>
+<rect x="124" y="559" width="1032" height="4" rx="2" fill="#564a43" class="thick"/>
+<g class="thick">
+<rect x="124" y="559" width="460" height="4" rx="2" fill="#ff8a24" class="grow"/>
+</g>
+<g class="knob">
+<circle cx="584" cy="561" r="7"/>
+</g>
+<g class="hov">
+<rect x="696" y="366" width="164" height="108" rx="8"/>
+<use href="#v2" x="699" y="369" width="158" height="82"/>
+<path d="M684 560v18l5-4 4 8 4-2-4-8h7z" stroke="#000" stroke-width=".8"/>
+<text x="778" y="467" font-size="12" fill="#2a1a10" font-weight="700" text-anchor="middle">00:58:12</text>
+</g>
+<text x="124" y="547" class="q8 t" style="animation-delay:-0.6s">00:42:16</text>
+<text x="124" y="547" class="q8 t" style="animation-delay:-23.6s">00:42:17</text>
+<text x="124" y="547" class="q8 t" style="animation-delay:-22.6s">00:42:18</text>
+<text x="124" y="547" class="q8 t" style="animation-delay:-21.6s">00:42:19</text>
+<text x="124" y="547" class="q8 t" style="animation-delay:-20.6s">00:42:20</text>
+<text x="124" y="547" class="q8 t" style="animation-delay:-19.6s">00:42:21</text>
+<text x="1156" y="547" font-size="12" fill="#b9aaa0" text-anchor="end">01:36:40</text>
+<g><path d="M522.0 578h3v16h-3zM538.0 578v16l-12-8z"/><path d="M755.0 578h3v16h-3zM742.0 578v16l12-8z"/></g>
+<path transform="translate(582.0 586)" d="M-9-9a13 13 0 1 0 9-4M1-17l-6 4 6 4" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text class="q13" x="582" y="590">10</text>
+<path transform="translate(698.0 586)" d="M9-9a13 13 0 1 1-9-4M-1-17l6 4-6 4" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text class="q13" x="698" y="590">10</text>
+<circle cx="640" cy="586" r="20" fill="url(#or)"/><path d="M633.0 578h5v16h-5zM642.0 578h5v16h-5z"/>
+<path d="M124 581h5l7-6v22l-7-6h-5zM141 580q5 6 0 12" fill="none" stroke="#fff" stroke-width="1.8"/>
+<rect x="152" y="584" width="66" height="4" rx="2" fill="#564a43"/>
+<rect x="152" y="584" width="46" height="4" rx="2" fill="#ff8a24"/>
+<circle cx="198" cy="586" r="5"/>
+<rect x="784" y="572" width="56" height="28" rx="7" fill="#2b221d"/>
+<text class="q10" x="812" y="591">Audio</text>
+<rect x="846" y="572" width="44" height="28" rx="7" fill="#2b221d"/>
+<text class="q10" x="868" y="591">Fill</text>
+<rect x="896" y="572" width="40" height="28" rx="7" fill="#2b221d"/>
+<text x="916" y="591" font-size="12" fill="#ff9a3d" font-weight="600" text-anchor="middle">CC</text>
+<rect x="942" y="572" width="44" height="28" rx="7" fill="#2b221d"/>
+<text class="q10" x="964" y="591">1.0x</text>
+<rect x="992" y="572" width="80" height="28" rx="7" fill="#2b221d"/>
+<text class="q10" x="1032" y="591">Equalizer</text>
+<rect x="1078" y="572" width="78" height="28" rx="7" fill="#2b221d"/>
+<text class="q10" x="1117" y="591">Settings</text>
+</g>
+<g class="sc s2">
+<rect x="99" y="127" width="1082" height="492" rx="14" fill="#4a3428"/>
+<rect x="100" y="128" width="1080" height="490" rx="13" fill="#151110"/>
+<use href="#logo" x="112" y="134" width="20" height="22"/>
+<text class="q17" x="138" y="150">EVP Media</text>
+<text class="q18" x="228" y="150" xml:space="preserve">File     Playback     Audio     Video     Subtitles     Help</text>
+<text class="q1" x="1088" y="150">Golden Hour.mkv</text>
+<path d="M1116 146h10M1138 140h9v9h-9zM1159 141l9 9m0-9l-9 9" stroke="#b9aaa0" fill="none"/>
+<g clip-path="url(#c2)">
+<use href="#v1" x="100" y="162" width="700" height="366"/>
+</g>
+<rect x="226" y="476" width="448" height="36" rx="6" fill="#000" opacity=".66"/>
+<text x="450" y="500" class="q19 a">The river looks different tonight.</text>
+<text x="450" y="500" class="q19 b">আজ রাতে নদীটা অন্যরকম লাগছে।</text>
+<rect x="124" y="551" width="652" height="4" rx="2" fill="#564a43"/>
+<rect x="124" y="551" width="330" height="4" rx="2" fill="#ff8a24" class="prog"/>
+<g><path d="M332.0 578h3v16h-3zM348.0 578v16l-12-8z"/><path d="M565.0 578h3v16h-3zM552.0 578v16l12-8z"/></g>
+<path transform="translate(392.0 586)" d="M-9-9a13 13 0 1 0 9-4M1-17l-6 4 6 4" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text class="q13" x="392" y="590">10</text>
+<path transform="translate(508.0 586)" d="M9-9a13 13 0 1 1-9-4M-1-17l6 4-6 4" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text class="q13" x="508" y="590">10</text>
+<circle cx="450" cy="586" r="20" fill="url(#or)"/><path d="M443.0 578h5v16h-5zM452.0 578h5v16h-5z"/>
+<path d="M124 581h5l7-6v22l-7-6h-5zM141 580q5 6 0 12" fill="none" stroke="#fff" stroke-width="1.8"/>
+<rect x="152" y="584" width="66" height="4" rx="2" fill="#564a43"/>
+<rect x="152" y="584" width="46" height="4" rx="2" fill="#ff8a24"/>
+<circle cx="198" cy="586" r="5"/>
+<rect x="800" y="162" width="380" height="456" fill="#1f1815"/>
+<text class="q11" x="824" y="188">AUDIO TRACK</text>
+<g class="sel">
+<rect x="816" y="198" width="348" height="30" rx="8" fill="url(#or)"/>
+</g>
+<text class="q0" x="830" y="218">English</text>
+<text class="q14" x="1150" y="218">5.1 Surround</text>
+<text class="q0" x="830" y="252">বাংলা (Bangla)</text>
+<text class="q14" x="1150" y="252">Stereo</text>
+<text class="q11" x="824" y="290">SUBTITLES  CC</text>
+<g class="sel">
+<rect x="816" y="300" width="348" height="30" rx="8" fill="url(#or)"/>
+</g>
+<text class="q0" x="830" y="320">English</text>
+<text class="q14" x="1150" y="320">SRT</text>
+<text class="q0" x="830" y="354">বাংলা (Bangla)</text>
+<text class="q14" x="1150" y="354">SRT</text>
+<text x="830" y="388" font-size="14" fill="#b9aaa0">Off</text>
+<text class="q11" x="824" y="420">EQUALIZER</text>
+<rect x="830" y="436" width="14" height="66" rx="4" fill="#332823"/>
+<rect x="830" y="456" width="14" height="46" rx="4" fill="url(#or)" class="eq" style="animation-delay:-18.60s"/>
+<text class="q4" x="837" y="516">60</text>
+<rect x="873" y="436" width="14" height="66" rx="4" fill="#332823"/>
+<rect x="873" y="444" width="14" height="58" rx="4" fill="url(#or)" class="eq" style="animation-delay:-18.97s"/>
+<text class="q4" x="880" y="516">170</text>
+<rect x="916" y="436" width="14" height="66" rx="4" fill="#332823"/>
+<rect x="916" y="462" width="14" height="40" rx="4" fill="url(#or)" class="eq" style="animation-delay:-19.34s"/>
+<text class="q4" x="923" y="516">310</text>
+<rect x="959" y="436" width="14" height="66" rx="4" fill="#332823"/>
+<rect x="959" y="474" width="14" height="28" rx="4" fill="url(#or)" class="eq" style="animation-delay:-19.71s"/>
+<text class="q4" x="966" y="516">600</text>
+<rect x="1002" y="436" width="14" height="66" rx="4" fill="#332823"/>
+<rect x="1002" y="466" width="14" height="36" rx="4" fill="url(#or)" class="eq" style="animation-delay:-20.08s"/>
+<text class="q4" x="1009" y="516">1k</text>
+<rect x="1045" y="436" width="14" height="66" rx="4" fill="#332823"/>
+<rect x="1045" y="452" width="14" height="50" rx="4" fill="url(#or)" class="eq" style="animation-delay:-20.45s"/>
+<text class="q4" x="1052" y="516">3k</text>
+<rect x="1088" y="436" width="14" height="66" rx="4" fill="#332823"/>
+<rect x="1088" y="440" width="14" height="62" rx="4" fill="url(#or)" class="eq" style="animation-delay:-20.82s"/>
+<text class="q4" x="1095" y="516">6k</text>
+<rect x="1131" y="436" width="14" height="66" rx="4" fill="#332823"/>
+<rect x="1131" y="454" width="14" height="48" rx="4" fill="url(#or)" class="eq" style="animation-delay:-21.19s"/>
+<text class="q4" x="1138" y="516">12k</text>
+<text class="q11" x="824" y="544">SETTINGS</text>
+<text class="q20" x="824" y="567">Playback speed</text>
+<text class="q21" x="1156" y="567">1.0x</text>
+<text class="q20" x="824" y="588">Video fit</text>
+<text class="q21" x="1156" y="588">Fill</text>
+<text class="q20" x="824" y="609">Volume</text>
+<text class="q21" x="1156" y="609">Synced with system</text>
+</g>
+<g class="sc s3">
+<rect x="79" y="127" width="822" height="492" rx="14" fill="#4a3428"/>
+<rect x="80" y="128" width="820" height="490" rx="13" fill="#151110"/>
+<use href="#logo" x="92" y="134" width="20" height="22"/>
+<text class="q17" x="118" y="150">EVP Media</text>
+<text class="q18" x="208" y="150" xml:space="preserve">File     Playback     Audio     Video     Subtitles     Help</text>
+<text class="q1" x="808" y="150">Library</text>
+<path d="M836 146h10M858 140h9v9h-9zM879 141l9 9m0-9l-9 9" stroke="#b9aaa0" fill="none"/>
+<rect x="80" y="162" width="180" height="456" fill="#1f1815"/>
+<text class="q11" x="100" y="192">FOLDERS</text>
+<rect x="90" y="204" width="160" height="32" rx="8" fill="#3a2619"/>
+<use href="#folder" x="102" y="212" width="19" height="16"/>
+<text x="130" y="225" font-size="14">Movies</text>
+<text class="q1" x="240" y="225">24</text>
+<use href="#folder" x="102" y="252" width="19" height="16"/>
+<text x="130" y="265" font-size="14">Series</text>
+<text class="q1" x="240" y="265">48</text>
+<use href="#folder" x="102" y="292" width="19" height="16"/>
+<text x="130" y="305" font-size="14">Camera</text>
+<text class="q1" x="240" y="305">132</text>
+<use href="#folder" x="102" y="332" width="19" height="16"/>
+<text x="130" y="345" font-size="14">Downloads</text>
+<text class="q1" x="240" y="345">17</text>
+<use href="#folder" x="102" y="372" width="19" height="16"/>
+<text x="130" y="385" font-size="14">Lectures</text>
+<text class="q1" x="240" y="385">36</text>
+<text x="282" y="192" font-size="20" font-weight="700">Movies</text>
+<text class="q1" x="880" y="192">24 videos</text>
+<use href="#v1" x="282" y="208" width="188" height="104"/>
+<rect x="410" y="290" width="54" height="17" rx="4" fill="#000" opacity=".7"/>
+<text class="q2" x="437" y="303">1:36:40</text>
+<text class="q3" x="282" y="330">Golden Hour.mkv</text>
+<use href="#v2" x="486" y="208" width="188" height="104"/>
+<rect x="614" y="290" width="54" height="17" rx="4" fill="#000" opacity=".7"/>
+<text class="q2" x="641" y="303">42:05</text>
+<text class="q3" x="486" y="330">Blue Coast.mp4</text>
+<use href="#v3" x="690" y="208" width="188" height="104"/>
+<rect x="818" y="290" width="54" height="17" rx="4" fill="#000" opacity=".7"/>
+<text class="q2" x="845" y="303">1:12:18</text>
+<text class="q3" x="690" y="330">Deep Forest.avi</text>
+<use href="#v2" x="282" y="342" width="188" height="104"/>
+<rect x="410" y="424" width="54" height="17" rx="4" fill="#000" opacity=".7"/>
+<text class="q2" x="437" y="437">08:51</text>
+<text class="q3" x="282" y="464">Old Harbour.mov</text>
+<use href="#v3" x="486" y="342" width="188" height="104"/>
+<rect x="614" y="424" width="54" height="17" rx="4" fill="#000" opacity=".7"/>
+<text class="q2" x="641" y="437">23:30</text>
+<text class="q3" x="486" y="464">Hill Road.webm</text>
+<use href="#v1" x="690" y="342" width="188" height="104"/>
+<rect x="818" y="424" width="54" height="17" rx="4" fill="#000" opacity=".7"/>
+<text class="q2" x="845" y="437">54:12</text>
+<text class="q3" x="690" y="464">River Town.flv</text>
+<use href="#v3" x="282" y="476" width="188" height="104"/>
+<rect x="410" y="558" width="54" height="17" rx="4" fill="#000" opacity=".7"/>
+<text class="q2" x="437" y="571">17:44</text>
+<text class="q3" x="282" y="598">Monsoon.ts</text>
+<use href="#v1" x="486" y="476" width="188" height="104"/>
+<rect x="614" y="558" width="54" height="17" rx="4" fill="#000" opacity=".7"/>
+<text class="q2" x="641" y="571">1:05:09</text>
+<text class="q3" x="486" y="598">Night Ferry.m4v</text>
+<use href="#v2" x="690" y="476" width="188" height="104"/>
+<rect x="818" y="558" width="54" height="17" rx="4" fill="#000" opacity=".7"/>
+<text class="q2" x="845" y="571">12:02</text>
+<text class="q3" x="690" y="598">First Light.wmv</text>
+<rect x="942" y="126" width="258" height="496" rx="40" fill="#4a3428"/>
+<rect x="946" y="130" width="250" height="488" rx="36" fill="#151110"/>
+<rect x="1036" y="140" width="70" height="18" rx="9" fill="#000"/>
+<text x="968" y="192" font-size="18" font-weight="800">EVP Media</text>
+<use href="#logo" x="1146" y="168" width="28" height="32"/>
+<g class="in">
+<rect x="958" y="212" width="226" height="52" rx="12" fill="#261d19"/>
+<use href="#folder" x="972" y="227" width="27" height="22"/>
+<text class="q0" x="1012" y="235">Camera</text>
+<text class="q9" x="1012" y="253">132 videos</text>
+</g>
+<g class="in">
+<rect x="958" y="274" width="226" height="52" rx="12" fill="#261d19"/>
+<use href="#folder" x="972" y="289" width="27" height="22"/>
+<text class="q0" x="1012" y="297">Downloads</text>
+<text class="q9" x="1012" y="315">17 videos</text>
+</g>
+<g class="in">
+<rect x="958" y="336" width="226" height="52" rx="12" fill="#261d19"/>
+<use href="#folder" x="972" y="351" width="27" height="22"/>
+<text class="q0" x="1012" y="359">WhatsApp Video</text>
+<text class="q9" x="1012" y="377">64 videos</text>
+</g>
+<g class="in">
+<rect x="958" y="398" width="226" height="52" rx="12" fill="#261d19"/>
+<use href="#folder" x="972" y="413" width="27" height="22"/>
+<text class="q0" x="1012" y="421">Movies</text>
+<text class="q9" x="1012" y="439">24 videos</text>
+</g>
+<g class="in">
+<rect x="958" y="460" width="226" height="52" rx="12" fill="#261d19"/>
+<use href="#folder" x="972" y="475" width="27" height="22"/>
+<text class="q0" x="1012" y="483">Screen recordings</text>
+<text class="q9" x="1012" y="501">9 videos</text>
+</g>
+<g class="in">
+<rect x="958" y="522" width="226" height="52" rx="12" fill="#261d19"/>
+<use href="#folder" x="972" y="537" width="27" height="22"/>
+<text class="q0" x="1012" y="545">Lectures</text>
+<text class="q9" x="1012" y="563">36 videos</text>
+</g>
+<g class="perm">
+<rect x="958" y="286" width="226" height="168" rx="18"/>
+<use href="#folder" x="1057" y="304" width="28" height="23"/>
+<text x="1071" y="354" font-size="14" fill="#24150c" font-weight="700" text-anchor="middle">Allow EVP Media to</text>
+<text x="1071" y="373" font-size="14" fill="#24150c" font-weight="700" text-anchor="middle">access your videos?</text>
+<text x="1071" y="393" font-size="11" fill="#7a675b" text-anchor="middle">Asked only once</text>
+<rect x="1012" y="408" width="118" height="32" rx="16" fill="url(#or)"/>
+<text x="1071" y="429" font-size="14" font-weight="700" text-anchor="middle">Allow</text>
+</g>
+<circle class="tap" cx="1071" cy="424" r="24" fill="#ff9a3d"/>
+</g>
+<g class="sc s4">
+<text x="640" y="184" font-size="36" font-weight="800" text-anchor="middle">One player. Every screen.</text>
+<text x="640" y="216" font-size="17" fill="#e9d9cd" text-anchor="middle">Download EVP Media free for your device</text>
+<rect x="108" y="250" width="254" height="150" rx="18" fill="#241a15" stroke="#4a3428"/>
+<rect x="108" y="250" width="254" height="150" rx="18" fill="none" class="glow" stroke="#ff8a24" stroke-width="3" style="animation-delay:-3.5s"/>
+<path transform="translate(130 276)" d="M4 6h30v20H4zM14 33h10M19 26v7" fill="none" stroke="#ff9a3d" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="q5" x="184" y="294">Windows</text>
+<text class="q6" x="184" y="316">.exe installer</text>
+<rect x="128" y="342" width="214" height="38" rx="19" fill="url(#or)"/>
+<text class="q7" x="244" y="366">Download</text>
+<path d="M188 353v13m-6-5l6 6 6-6M180 372h16" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="378" y="250" width="254" height="150" rx="18" fill="#241a15" stroke="#4a3428"/>
+<rect x="378" y="250" width="254" height="150" rx="18" fill="none" class="glow" stroke="#ff8a24" stroke-width="3" style="animation-delay:-3.0s"/>
+<path transform="translate(400 276)" d="M7 8h24v17H7zM2 30h34" fill="none" stroke="#ff9a3d" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="q5" x="454" y="294">macOS</text>
+<text class="q6" x="454" y="316">Desktop app</text>
+<rect x="398" y="342" width="214" height="38" rx="19" fill="url(#or)"/>
+<text class="q7" x="514" y="366">Download</text>
+<path d="M458 353v13m-6-5l6 6 6-6M450 372h16" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="648" y="250" width="254" height="150" rx="18" fill="#241a15" stroke="#4a3428"/>
+<rect x="648" y="250" width="254" height="150" rx="18" fill="none" class="glow" stroke="#ff8a24" stroke-width="3" style="animation-delay:-2.5s"/>
+<path transform="translate(670 276)" d="M4 8h30v22H4zM10 14l6 5-6 5M19 25h9" fill="none" stroke="#ff9a3d" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="q5" x="724" y="294">Linux</text>
+<text class="q6" x="724" y="316">Desktop app</text>
+<rect x="668" y="342" width="214" height="38" rx="19" fill="url(#or)"/>
+<text class="q7" x="784" y="366">Download</text>
+<path d="M728 353v13m-6-5l6 6 6-6M720 372h16" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="918" y="250" width="254" height="150" rx="18" fill="#241a15" stroke="#4a3428"/>
+<rect x="918" y="250" width="254" height="150" rx="18" fill="none" class="glow" stroke="#ff8a24" stroke-width="3" style="animation-delay:-2.0s"/>
+<path transform="translate(940 276)" d="M7 8h24v17H7zM2 30h34" fill="none" stroke="#ff9a3d" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="q5" x="994" y="294">Chromebook</text>
+<text class="q6" x="994" y="316">ChromeOS</text>
+<rect x="938" y="342" width="214" height="38" rx="19" fill="url(#or)"/>
+<text class="q7" x="1054" y="366">Download</text>
+<path d="M998 353v13m-6-5l6 6 6-6M990 372h16" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="243" y="418" width="254" height="150" rx="18" fill="#241a15" stroke="#4a3428"/>
+<rect x="243" y="418" width="254" height="150" rx="18" fill="none" class="glow" stroke="#ff8a24" stroke-width="3" style="animation-delay:-1.5s"/>
+<path transform="translate(265 444)" d="M11 2h16a2 2 0 012 2v30a2 2 0 01-2 2H11a2 2 0 01-2-2V4a2 2 0 012-2zM16 6h6" fill="none" stroke="#ff9a3d" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="q5" x="319" y="462">Android</text>
+<text class="q6" x="319" y="484">Phone app</text>
+<rect x="263" y="510" width="214" height="38" rx="19" fill="url(#or)"/>
+<text class="q7" x="379" y="534">Download</text>
+<path d="M323 521v13m-6-5l6 6 6-6M315 540h16" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="513" y="418" width="254" height="150" rx="18" fill="#241a15" stroke="#4a3428"/>
+<rect x="513" y="418" width="254" height="150" rx="18" fill="none" class="glow" stroke="#ff8a24" stroke-width="3" style="animation-delay:-1.0s"/>
+<path transform="translate(535 444)" d="M11 2h16a2 2 0 012 2v30a2 2 0 01-2 2H11a2 2 0 01-2-2V4a2 2 0 012-2zM16 6h6" fill="none" stroke="#ff9a3d" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="q5" x="589" y="462">iPhone</text>
+<text class="q6" x="589" y="484">iOS app</text>
+<rect x="533" y="510" width="214" height="38" rx="19" fill="url(#or)"/>
+<text class="q7" x="649" y="534">Download</text>
+<path d="M593 521v13m-6-5l6 6 6-6M585 540h16" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="783" y="418" width="254" height="150" rx="18" fill="#241a15" stroke="#4a3428"/>
+<rect x="783" y="418" width="254" height="150" rx="18" fill="none" class="glow" stroke="#ff8a24" stroke-width="3" style="animation-delay:-0.5s"/>
+<path transform="translate(805 444)" d="M19 4a15 15 0 100 30 15 15 0 100-30zM4 19h30M19 4q-9 15 0 30M19 4q9 15 0 30" fill="none" stroke="#ff9a3d" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="q5" x="859" y="462">Web</text>
+<text class="q6" x="859" y="484">Open in browser</text>
+<rect x="803" y="510" width="214" height="38" rx="19" fill="url(#or)"/>
+<text class="q7" x="919" y="534">Open</text>
+<text x="640" y="602" font-size="14" fill="#b9aaa0" text-anchor="middle">Free and open source under the MIT licence</text>
+</g>
+<rect x="80" y="650" width="268" height="4" rx="2" fill="#3a2c24"/>
+<g class="dot d1">
+<rect x="80" y="650" width="268" height="4" rx="2" fill="#ff8a24" class="fill d1"/>
+</g>
+<text class="q15" x="80" y="678">Player</text>
+<text x="80" y="678" class="q16 dot d1">Player</text>
+<rect x="364" y="650" width="268" height="4" rx="2" fill="#3a2c24"/>
+<g class="dot d2">
+<rect x="364" y="650" width="268" height="4" rx="2" fill="#ff8a24" class="fill d2"/>
+</g>
+<text class="q15" x="364" y="678">Audio, subtitles &amp; EQ</text>
+<text x="364" y="678" class="q16 dot d2">Audio, subtitles &amp; EQ</text>
+<rect x="648" y="650" width="268" height="4" rx="2" fill="#3a2c24"/>
+<g class="dot d3">
+<rect x="648" y="650" width="268" height="4" rx="2" fill="#ff8a24" class="fill d3"/>
+</g>
+<text class="q15" x="648" y="678">Video library</text>
+<text x="648" y="678" class="q16 dot d3">Video library</text>
+<rect x="932" y="650" width="268" height="4" rx="2" fill="#3a2c24"/>
+<g class="dot d4">
+<rect x="932" y="650" width="268" height="4" rx="2" fill="#ff8a24" class="fill d4"/>
+</g>
+<text class="q15" x="932" y="678">Every platform</text>
+<text x="932" y="678" class="q16 dot d4">Every platform</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkOTM0NWI2Ni05ZTJmLTQ3MGItYmFlNy0wNDIwZjhiMzA5MWIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGnnr3/84cgK9gllKMJ9yowAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkMzVjNDE5YS1iMTM3LTRjMjItOGU3ZC1mNWE3ODYwMzIwNzhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo+rWYUpUAD1ltl+tyZGgADwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggY6ID/3xN5N/B606M9zHiuNUKJzKE1rCuEb+qvwMX5CakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCmxtJ3gIX6kqqmWLqNp5DEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGqprfTbzppaBfl1JPkBKQhe7m86IN/Jyj2S7jEWik6bZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GXPEZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQ5MzQ1YjY2LTllMmYtNDcwYi1iYWU3LTA0MjBmOGIzMDkxYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjk5OWM3NDUyLTJhYmYtNDBhMy1hY2M1LTE1ZjA0NDgyNDBlYnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBjogP/fE3k38HrToz3MeK41QonMoTWsK4Rv6q/AxfkJqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggY/IM1OmEHOa3wXNLDMr9r84WC/93n7yE7r8MiUyyTh2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggu5zYxxXV7HzEZqU17P+mdr9IsXodpiIijGnf6GS5HnZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBXdodCm4kIH+c/r15tRZCTy514sqjk5gyy+6d73l0/WXeDgHspCelKiXY8mc/Cb2p4TPkQGhGUGfsfi3tAQN1g=</c2pa:manifest></metadata></svg>
