@@ -1,0 +1,7 @@
+Pods/
+*.xcworkspace
+*.xcodeproj
+DerivedData/
+build.log
+EVP/Assets.xcassets/AppIcon.appiconset/*.png
+EVP/Assets.xcassets/BucketLogo.imageset/*.png
