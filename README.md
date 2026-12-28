@@ -15,7 +15,7 @@ EVP Media helps you fix it in one tap — on Windows, macOS, Linux, Android,
 iPhone, and the web.
 
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android%20%7C%20iOS%20%7C%20Web-blue)
-![License](https://img.shields.io/badge/license-MIT%20%2F%20Android%20GPL--3.0-green)
+![License](https://img.shields.io/badge/license-GPL--3.0-green)
 ![Version](https://img.shields.io/badge/version-0.02-orange)
 ![Price](https://img.shields.io/badge/price-free-brightgreen)
 
@@ -249,7 +249,7 @@ the exact control you need.
 - **No ads, no tracking, no account, no analytics.**
 - Settings and per-file memory are stored locally on your device. Private
   mode saves nothing at all.
-- The code is open source under the [MIT License](LICENSE), so anyone can
+- The code is open source under the [GNU General Public License v3.0](LICENSE), so anyone can
   read exactly what the app does.
 
 ## Honest limits
@@ -369,7 +369,7 @@ you, Muse, for helping me make this possible.
 
 ## License
 
-[MIT](LICENSE) — Copyright (c) 2026 Mohammad Arafat.
+[GPL-3.0](LICENSE) — Copyright (C) 2026 Mohammad Arafat.
 
 EVP Media is free to use, copy, change, and share. If it solved a problem
 for you, that is exactly what it was made for.
@@ -377,10 +377,10 @@ for you, that is exactly what it was made for.
 
 ## Licence
 
-EVP Media's own code is MIT licensed (see [LICENSE](LICENSE)).
+EVP Media's own code is licensed under the GNU General Public License v3.0 (see [LICENSE](LICENSE)), Copyright (C) 2026 Mohammad Arafat.
 The **Android app** includes the libmpv + FFmpeg codec engine
 (`dev.jdtech.mpv:libmpv`), so the Android binary as a whole is
 distributed under **GPL-3.0-or-later**. Corresponding source:
 this repository plus https://github.com/mpv-android/mpv-android and
 https://ffmpeg.org/download.html — notices are in the app
-(`assets/NOTICES.txt`). All other builds remain MIT.
+(`assets/NOTICES.txt`). All builds are distributed under GPL-3.0.

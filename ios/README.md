@@ -1,42 +1,41 @@
-# EVP Media for iPhone
+# EVP Media - iOS
 
-**Every Video Player Media** — a free, open-source video player by
-Mohammad Arafat, made so nobody is left out.
+Minimal SwiftUI + WKWebView app embedding the player
+(`EVPMedia/EVPMedia/index.html`, same file as `../../web/index.html`).
+`Info.plist` includes `NSPhotoLibraryUsageDescription`, so iOS asks for
+photo-library permission and the app can show/play all your videos; files
+can also be picked from Files / iCloud Drive with the document picker.
 
-Liquid Glass (iOS 26 style) SwiftUI interface on the **MobileVLCKit
-(libVLC)** engine by VideoLAN: every format including MKV, dual-audio
-track selection, embedded + external subtitles, gestures (swipe to
-seek, side swipes for volume/brightness, double-tap to skip), lock,
-rotate, continue watching, favorites, playlist.
+## Build & install (no App Store needed)
 
-## Building
+Building requires a **Mac with Xcode** (free from the Mac App Store).
+There is no way to compile/sign an iOS app on Windows/Linux, and Apple
+does not allow installing unsigned apps downloaded from the internet.
 
-This project uses [XcodeGen](https://github.com/yonaskolb/XcodeGen) and
-CocoaPods (for MobileVLCKit):
+1. Open `EVPMedia/EVPMedia.xcodeproj` in Xcode.
+2. Select the **EVPMedia** target -> **Signing & Capabilities**.
+3. Choose your **Team**. A free Apple ID works: Xcode -> Settings ->
+   Accounts -> add your Apple ID; it appears as a "Personal Team".
+   If the bundle identifier is taken, change
+   `com.arafatquest.evpmedia` to something unique.
+4. Connect your iPhone with a cable (or same Wi-Fi), select it as the
+   run destination, press **Run** (Cmd+R).
+5. On the iPhone, trust the developer profile if asked:
+   Settings -> General -> VPN & Device Management.
 
-```sh
-brew install xcodegen
-./scripts/generate-icons.sh   # app icon + logo from ../logo.png
-xcodegen generate
-pod install
-open EVP.xcworkspace
-```
+**Free Apple ID limit:** the installed app stops working after **7 days**.
+Just press Run again in Xcode to reinstall - your files/settings inside
+the app may reset. A paid Apple Developer account ($99/year) extends this
+to 1 year and enables TestFlight/App Store distribution.
 
-Or push to GitHub — `../.github/workflows/ios.yml` builds on a free macOS
-runner for both the iOS Simulator and a real iPhone (arm64, unsigned)
-and uploads the `.app` bundles. The unsigned device build can be
-sideloaded onto a real iPhone (e.g. AltStore / Sideloadly).
+**For other people:** because this is open source, anyone with a Mac can
+download the source from GitHub and build/install it on their own iPhone
+the same way. The App Store is not required for source users.
 
-## Licence note
+## Honest limits
 
-The playback engine is [MobileVLCKit](https://code.videolan.org/videolan/VLCKit)
-(libVLC) by VideoLAN and the VLC authors, used unmodified under
-**LGPL-2.1-or-later**. Its source code is available from VideoLAN at
-https://code.videolan.org/videolan/VLCKit. EVP Media's own source code
-is open source; the LGPL does not force it, but we keep it open anyway.
-Credit is also shown in the app under Settings → About EVP Media.
-
-Icons: [Phosphor Icons](https://phosphoricons.com) (Fill), MIT — see
-`CREDITS.md` and `LICENSE-Phosphor.txt`.
-
-Built with the help of Muse (পিপ).
+- Playback uses WKWebView decoders: many **MKV** files and **AC3/DTS**
+  audio tracks cannot be decoded on iOS. The player says so plainly.
+  MP4 (H.264 + AAC) plays best.
+- iOS has no "all files" permission for the whole file system; access is
+  through Photos permission + the Files document picker.
