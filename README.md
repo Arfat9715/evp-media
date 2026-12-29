@@ -58,7 +58,7 @@ Desktop files come from the
 [latest release](https://github.com/Arfat9715/evp-media/releases/latest)
 (direct links below), or build from source
 (see [Build from source](#build-from-source)).
-Android is now available in the v0.03 release: [EVP-Media-Android.apk](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-Android.apk) (GPL-3.0, by Mohammad Arafat, built with libVLC under the LGPL). iPhone stays on the v0.02 release for now.
+Android final v0.03 builds are available: **[EVP-Media-Android.apk](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-Android.apk)** — universal for all Android phones (32-bit + 64-bit, your phone picks automatically), about 44 MB. Smaller options: [EVP-Media-32bit.apk](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-32bit.apk) (about 22 MB, for 32-bit phones like the Samsung Galaxy A03 Core) and [EVP-Media-64bit.apk](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-64bit.apk) (about 24 MB, for newer 64-bit phones). Same features and UI in all three (GPL-3.0, by Mohammad Arafat, built with libVLC under the LGPL). iPhone stays on the v0.02 release for now.
 
 ### Windows
 
@@ -96,11 +96,11 @@ or install it from the Linux terminal.
 | **Chromebook** (64-bit) | [`EVP-Media-Chromebook-x64.deb`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Chromebook-x64.deb) | `sudo apt install ./EVP-Media-Chromebook-x64.deb` |
 | **Chromebook** (ARM64) | [`EVP-Media-Chromebook-arm64.deb`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Chromebook-arm64.deb) | `sudo apt install ./EVP-Media-Chromebook-arm64.deb` |
 
-### Android / iPhone (v0.02, unchanged this round)
+### Android (v0.03 final builds) / iPhone (v0.02)
 
 | Your device | File to download | How to install |
 |---|---|---|
-| **Android** | [`EVP-Media-Android.apk`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-Android.apk) | Open the file on your phone, allow installs from your browser/file manager once, then allow video permission on first open — your gallery loads automatically by folder. |
+| **Android** | **[`EVP-Media-Android.apk`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-Android.apk)** — universal for all Android phones (32-bit + 64-bit, your phone picks automatically), about 44 MB; smaller options: [`EVP-Media-32bit.apk`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-32bit.apk) about 22 MB for 32-bit phones like the Samsung Galaxy A03 Core, and [`EVP-Media-64bit.apk`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-64bit.apk) about 24 MB for newer 64-bit phones. Same features and UI in all three | Open the file on your phone, allow installs from your browser/file manager once, then allow video permission on first open — your gallery loads automatically by folder. |
 | **iPhone / iPad** | [`EVP-Media-Web.html`](https://github.com/Arfat9715/evp-media/releases/download/v0.02/EVP-Media-Web.html) | Open it in Safari, tap **Share → Add to Home Screen**. It then opens like an app. There is no App Store version (see [Honest limits](#honest-limits)). |
 | **Any device (web)** | [`EVP-Media-Web.html`](https://github.com/Arfat9715/evp-media/releases/download/v0.02/EVP-Media-Web.html) | Open it in any modern browser. One single file, no server, no installation. |
 
