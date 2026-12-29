@@ -27,6 +27,8 @@ Visit **[https://evp-media.pages.dev/](https://evp-media.pages.dev/)** to see EV
 
 [Download](#download) · [How it works](#how-it-works) · [User guide](docs/USER_GUIDE.md) · [Features](#features) · [Privacy](#privacy) · [Build from source](#build-from-source)
 
+[EVP Media for Android](https://github.com/Arfat9715/evp-media-android) | [EVP Media for iPhone](https://github.com/Arfat9715/evp-media-ios)
+
 </div>
 
 ---
@@ -384,3 +386,4 @@ distributed under **GPL-3.0-or-later**. Corresponding source:
 this repository plus https://github.com/mpv-android/mpv-android and
 https://ffmpeg.org/download.html — notices are in the app
 (`assets/NOTICES.txt`). All builds are distributed under GPL-3.0.
+[EVP Media for Android](https://github.com/Arfat9715/evp-media-android) · [EVP Media for 
