@@ -58,7 +58,7 @@ Desktop files come from the
 [latest release](https://github.com/Arfat9715/evp-media/releases/latest)
 (direct links below), or build from source
 (see [Build from source](#build-from-source)).
-Android/iPhone stay on the v0.02 release for now and are linked as such.
+Android is now available in the v0.03 release: [EVP-Media-Android.apk](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-Android.apk) (GPL-3.0, by Mohammad Arafat, built with libVLC under the LGPL). iPhone stays on the v0.02 release for now.
 
 ### Windows
 
@@ -100,7 +100,7 @@ or install it from the Linux terminal.
 
 | Your device | File to download | How to install |
 |---|---|---|
-| **Android** | [`EVP-Media-Android.apk`](https://github.com/Arfat9715/evp-media/releases/download/v0.02/EVP-Media-Android.apk) | Open the file on your phone, allow installs from your browser/file manager once, then allow video permission on first open — your gallery loads automatically by folder. |
+| **Android** | [`EVP-Media-Android.apk`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-Android.apk) | Open the file on your phone, allow installs from your browser/file manager once, then allow video permission on first open — your gallery loads automatically by folder. |
 | **iPhone / iPad** | [`EVP-Media-Web.html`](https://github.com/Arfat9715/evp-media/releases/download/v0.02/EVP-Media-Web.html) | Open it in Safari, tap **Share → Add to Home Screen**. It then opens like an app. There is no App Store version (see [Honest limits](#honest-limits)). |
 | **Any device (web)** | [`EVP-Media-Web.html`](https://github.com/Arfat9715/evp-media/releases/download/v0.02/EVP-Media-Web.html) | Open it in any modern browser. One single file, no server, no installation. |
 
