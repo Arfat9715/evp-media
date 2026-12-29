@@ -16,7 +16,7 @@ iPhone, and the web.
 
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android%20%7C%20iOS%20%7C%20Web-blue)
 ![License](https://img.shields.io/badge/license-GPL--3.0-green)
-![Version](https://img.shields.io/badge/version-0.02-orange)
+![Version](https://img.shields.io/badge/version-0.03-orange)
 ![Price](https://img.shields.io/badge/price-free-brightgreen)
 
 **No ads. No tracking. No account. Your files never leave your device.**
