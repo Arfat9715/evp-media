@@ -64,26 +64,26 @@ Android final v0.04 builds are available: **[EVP-Media-Android.apk](https://gith
 
 | Your device | File to download | How to install |
 |---|---|---|
-| **Windows** (64-bit) | [`EVP-Media-Setup.exe`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Setup.exe) | Double-click it. It installs for your user only (no admin needed) and creates Desktop and Start Menu shortcuts; EVP Media also appears in "Open with". |
-| **Windows ARM64** | [`EVP-Media-Setup-ARM64.exe`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Setup-ARM64.exe) | Same as above, for ARM64 Windows PCs. |
+| **Windows** (64-bit) | [`EVP-Media-Setup.exe`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-Setup.exe) | Double-click it. It installs for your user only (no admin needed) and creates Desktop and Start Menu shortcuts; EVP Media also appears in "Open with". |
+| **Windows ARM64** | [`EVP-Media-Setup-ARM64.exe`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-Setup-ARM64.exe) | Same as above, for ARM64 Windows PCs. |
 
 ### macOS
 
 | Your device | File to download | How to install |
 |---|---|---|
-| **macOS** (Apple Silicon) | [`EVP-Media-macOS-arm64.dmg`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-macOS-arm64.dmg) · [`.zip`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-macOS-arm64.zip) | Open the .dmg (or unzip) and drag **EVP Media.app** into Applications. First open: right-click → Open. |
-| **macOS** (Intel) | [`EVP-Media-macOS-x64.dmg`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-macOS-x64.dmg) · [`.zip`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-macOS-x64.zip) | Same as above, for Intel Macs. |
+| **macOS** (Apple Silicon) | [`EVP-Media-macOS-arm64.dmg`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-macOS-arm64.dmg) · [`.zip`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-macOS-arm64.zip) | Open the .dmg (or unzip) and drag **EVP Media.app** into Applications. First open: right-click → Open. |
+| **macOS** (Intel) | [`EVP-Media-macOS-x64.dmg`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-macOS-x64.dmg) · [`.zip`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-macOS-x64.zip) | Same as above, for Intel Macs. |
 
 ### Linux
 
 | Your device | File to download | How to install |
 |---|---|---|
-| **Linux x64** (any distro) | [`EVP-Media-Linux-x64.AppImage`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Linux-x64.AppImage) | Make it executable (`chmod +x EVP-Media-Linux-x64.AppImage`), then double-click / run it. No installation needed. |
-| **Linux x64** (Ubuntu/Debian) | [`EVP-Media-Linux-x64.deb`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Linux-x64.deb) | Run `sudo apt install ./EVP-Media-Linux-x64.deb`. |
-| **Linux x64** (Fedora/RHEL) | [`EVP-Media-Linux-x64.rpm`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Linux-x64.rpm) | Run `sudo dnf install ./EVP-Media-Linux-x64.rpm`. |
-| **Linux ARM64** (any distro) | [`EVP-Media-Linux-arm64.AppImage`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Linux-arm64.AppImage) | Make it executable, then double-click / run it. |
-| **Linux ARM64** (Ubuntu/Debian) | [`EVP-Media-Linux-arm64.deb`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Linux-arm64.deb) | Run `sudo apt install ./EVP-Media-Linux-arm64.deb`. |
-| **Linux ARM64** (Fedora/RHEL) | [`EVP-Media-Linux-arm64.rpm`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Linux-arm64.rpm) | Run `sudo dnf install ./EVP-Media-Linux-arm64.rpm`. |
+| **Linux x64** (any distro) | [`EVP-Media-Linux-x64.AppImage`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-Linux-x64.AppImage) | Make it executable (`chmod +x EVP-Media-Linux-x64.AppImage`), then double-click / run it. No installation needed. |
+| **Linux x64** (Ubuntu/Debian) | [`EVP-Media-Linux-x64.deb`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-Linux-x64.deb) | Run `sudo apt install ./EVP-Media-Linux-x64.deb`. |
+| **Linux x64** (Fedora/RHEL) | [`EVP-Media-Linux-x64.rpm`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-Linux-x64.rpm) | Run `sudo dnf install ./EVP-Media-Linux-x64.rpm`. |
+| **Linux ARM64** (any distro) | [`EVP-Media-Linux-arm64.AppImage`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-Linux-arm64.AppImage) | Make it executable, then double-click / run it. |
+| **Linux ARM64** (Ubuntu/Debian) | [`EVP-Media-Linux-arm64.deb`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-Linux-arm64.deb) | Run `sudo apt install ./EVP-Media-Linux-arm64.deb`. |
+| **Linux ARM64** (Fedora/RHEL) | [`EVP-Media-Linux-arm64.rpm`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-Linux-arm64.rpm) | Run `sudo dnf install ./EVP-Media-Linux-arm64.rpm`. |
 
 ### Chromebook
 
@@ -93,8 +93,8 @@ or install it from the Linux terminal.
 
 | Your device | File to download | How to install |
 |---|---|---|
-| **Chromebook** (64-bit) | [`EVP-Media-Chromebook-x64.deb`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Chromebook-x64.deb) | `sudo apt install ./EVP-Media-Chromebook-x64.deb` |
-| **Chromebook** (ARM64) | [`EVP-Media-Chromebook-arm64.deb`](https://github.com/Arfat9715/evp-media/releases/latest/download/EVP-Media-Chromebook-arm64.deb) | `sudo apt install ./EVP-Media-Chromebook-arm64.deb` |
+| **Chromebook** (64-bit) | [`EVP-Media-Chromebook-x64.deb`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-Chromebook-x64.deb) | `sudo apt install ./EVP-Media-Chromebook-x64.deb` |
+| **Chromebook** (ARM64) | [`EVP-Media-Chromebook-arm64.deb`](https://github.com/Arfat9715/evp-media/releases/download/v0.03/EVP-Media-Chromebook-arm64.deb) | `sudo apt install ./EVP-Media-Chromebook-arm64.deb` |
 
 ### Android (v0.04 final builds) / iPhone (v0.02)
 
